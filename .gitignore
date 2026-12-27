@@ -1,0 +1,30 @@
+# Draft / source design files (never deploy)
+*.indd
+*.idml
+*.psd
+*.ai
+*.pdf
+
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backups & editor temp files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+
+# Local dev server temp, logs & caches
+*.log
+*.pid
+.cache/
+.temp/
+.tmp/
+__pycache__/
+*.pyc
+.http-server/

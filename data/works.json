@@ -1,0 +1,1881 @@
+{
+  "studio": {
+    "name": "DOJO Studio",
+    "artist": "Paul Chung",
+    "role": "Spatial Artist · Architectural Designer · Woodcraft Practice",
+    "tagline": "Merging woodcraft, reclaimed materiality, and site-specific architectural installation.",
+    "bioShort": "Paul Chung merges woodcraft and architectural installation, reimagining nature's forms through tactile works. Bridging product design, material R&D, and spatial craft, DOJO Studio translates raw, reclaimed, and sustainable materials into installations, sculptures, lighting, and furniture.",
+    "portrait": "assets/images/about/paul-chung-portrait.webp",
+    "contact": {
+      "address": "Unit 17, 12/F, Block A, Wah Tat Industrial Centre, 8-10 Wah Sing Street, Kwai Chung, New Territories, Hong Kong",
+      "addressShort": "Unit 17, 12/F, Block A, Wah Tat Industrial Centre, Kwai Chung, Hong Kong",
+      "email": "paul24654206@gmail.com",
+      "phone": "+852 61147916",
+      "instagram": "@dojo_hk_studio",
+      "instagramUrl": "https://www.instagram.com/dojo_hk_studio/"
+    },
+    "languages": [
+      "English",
+      "Cantonese",
+      "Mandarin"
+    ],
+    "skills": [
+      "Wood sculpting & traditional joinery",
+      "Site-specific spatial installation",
+      "3D modeling & rPET digital fabrication",
+      "Inflatable soft-robotics & kinetic structures",
+      "Concrete, ceramic & earth form molding",
+      "Material R&D & fabric sewing"
+    ],
+    "education": [
+      {
+        "degree": "Master of Architecture RIBA (Part II) — Distinction",
+        "institution": "University of Westminster",
+        "note": "RIBA President's Medals Nominated Entry (2021)"
+      },
+      {
+        "degree": "Bachelor of Applied Science (Architectural Science)",
+        "institution": "Curtin University of Technology",
+        "note": ""
+      }
+    ],
+    "experience": [
+      {
+        "period": "2022–2025",
+        "studio": "HIR STUDIO",
+        "role": "Architectural Designer"
+      },
+      {
+        "period": "2019",
+        "studio": "AONA STUDIO",
+        "role": "Research Assistant"
+      },
+      {
+        "period": "2014–2018",
+        "studio": "STUDIO OFF",
+        "role": "Architectural Assistant"
+      },
+      {
+        "period": "2013–2014",
+        "studio": "ERAVOLUTION",
+        "role": "Product Designer"
+      }
+    ],
+    "exhibitionsAndAwards": [
+      {
+        "year": "2026",
+        "title": "SPARK Architectural Residency 2026 — Ifö Center & SPARK Malmö Results Exhibition",
+        "location": "Sweden",
+        "workSlug": "crafting-ecologies"
+      },
+      {
+        "year": "2026",
+        "title": "ILLUMINATED SPIRIT — AIR Results Exhibition (Shiroishi Zao)",
+        "location": "Japan",
+        "workSlug": "illuminated-spirit"
+      },
+      {
+        "year": "2025",
+        "title": "Good Design Award (Built Environment / Installation Design)",
+        "location": "Japan",
+        "workSlug": "synchronisation"
+      },
+      {
+        "year": "2025",
+        "title": "DFA Design for Asia Awards — Silver Award (Spatial Design)",
+        "location": "Hong Kong",
+        "workSlug": "synchronisation"
+      },
+      {
+        "year": "2025",
+        "title": "Golden Pin Design Award — Mark Winner (Spatial Design)",
+        "location": "Taiwan",
+        "workSlug": "synchronisation"
+      },
+      {
+        "year": "2024",
+        "title": "PMQ deTour 2024 — Hz Lab",
+        "location": "Hong Kong",
+        "workSlug": "hz-lab"
+      },
+      {
+        "year": "2023",
+        "title": "Inter-Island Festival — Island Synchronisation",
+        "location": "Chi Ma Wan, Hong Kong",
+        "workSlug": "synchronisation"
+      },
+      {
+        "year": "2022",
+        "title": "Transformation of Sensory Garden at Kwun Tong Promenade (HKIA Merit Entry)",
+        "location": "Hong Kong",
+        "workSlug": null
+      },
+      {
+        "year": "2021",
+        "title": "PMQ deTour 2021 — Dancing with the Light & Elder",
+        "location": "Hong Kong",
+        "workSlug": "elder"
+      },
+      {
+        "year": "2021",
+        "title": "Sculpture Camp HK — Whale Fall",
+        "location": "Hong Kong",
+        "workSlug": "whale"
+      },
+      {
+        "year": "2021",
+        "title": "RIBA President's Medals Nominated Entry (Part II)",
+        "location": "United Kingdom",
+        "workSlug": null
+      },
+      {
+        "year": "2021",
+        "title": "London Festival of Architecture — Climate Demonstrator",
+        "location": "London, UK",
+        "workSlug": null
+      },
+      {
+        "year": "2021",
+        "title": "Hong Kong Modern Exhibition (Illustration)",
+        "location": "Hong Kong",
+        "workSlug": null
+      },
+      {
+        "year": "2020",
+        "title": "Harbourfront Public Furniture Competition",
+        "location": "Hong Kong",
+        "workSlug": null
+      },
+      {
+        "year": "2018",
+        "title": "Made of Bamboo Exhibition (Urban Furniture)",
+        "location": "Hong Kong",
+        "workSlug": null
+      },
+      {
+        "year": "2016",
+        "title": "Roca One Day Design Challenge — 1st Prize",
+        "location": "Hong Kong",
+        "workSlug": null
+      }
+    ]
+  },
+  "works": [
+    {
+      "slug": "crafting-ecologies",
+      "title": "Crafting Ecologies",
+      "subtitle": "What If Nature Comes First? — Material Experiments & Ecological Clusters",
+      "year": "2026",
+      "category": "spatial",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "SPARK Architectural Residency 2026 · Ifö Center, Sweden",
+      "location": "Ceramic Landfill, Ifö Center, Bromölla, Sweden",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Local Raw Clay",
+        "Ceramic Waste",
+        "Natural Fibers & Soil",
+        "Reclaimed Timber"
+      ],
+      "awards": [
+        "SPARK Architectural Residency 2026 — Ifö Center & SPARK Malmö Results Exhibition"
+      ],
+      "youtubeUrl": null,
+      "curatePending": false,
+      "coverImage": "assets/images/crafting-ecologies-01.webp",
+      "summary": "Field-tested ecological micro-habitats at Sweden's historic Ifö Center ceramic landfill, translating industrial remnants and local organic waste into six site-specific habitats for insects, birds, and moss.",
+      "description": [
+        "Developed during the SPARK Architectural Residency 2026 at Ifö Center in Bromölla, Sweden, this project responds directly to the Oslo Architecture Triennale theme: 'What if nature comes first?' It translates the tension between industrial ceramic legacy and natural resilience into a field-tested architectural proposal.",
+        "Six micro-habitats—The Sphere, The Nest, The Stones, The Column, The Tower, and The Ring—are distributed across deadwood piles, tree branches, moss-covered boulders, and open vegetation. Built through low-energy manual stacking, cob-like timber scaffolding, and graded mixtures of crushed historical ceramic waste, firepit carbon, reed stems, pine needles, and local raw clay, the structures re-enter the landfill's living ecology over time."
+      ],
+      "specs": {
+        "typology": "Site-Specific Land Art & Ecological Architecture",
+        "components": "Six micro-habitats (The Sphere, The Nest, The Stones, The Column, The Tower, The Ring)",
+        "process": "On-site waste mapping, 17 material gradation tests, manual clay/soil stacking & primitive cob framing"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "On-site fallen branches, deadwood & pine needles",
+        "origin": "Collected within Ifö Center Ceramic Landfill, Sweden",
+        "joinery": "Primitive cob-house timber scaffolding bound with clay and local soil",
+        "sustainability": "100% locally scavenged, zero kiln firing, biodegradable re-entry into forest floor"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Strong fit for ecological architecture triennales, land-art biennials, circular material research residencies, and regenerative landscape open calls.",
+        "touringAdaptability": "Methodology is fully site-adaptive: can be replicated on any post-industrial or coastal site using local waste streams and soil.",
+        "mediaStatus": "10 HD photographs curated via visual similarity matching against Art Portfolio PDF p.05–07 (max 1800px WebP)."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/crafting-ecologies-01.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "01 · THE STONES (Hero)",
+          "caption": "THE STONES — Triad of ceramic-waste, local soil, and raw clay micro-habitats perched atop a moss-covered boulder."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-02.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "02 · THE TOWER",
+          "caption": "THE TOWER — Level front elevation showing manually stacked carbon, soil, reed, and raw clay striations housing stacked wood segments."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-03.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "03 · THE NEST",
+          "caption": "THE NEST — Primitive cob-and-twig micro-habitat wrapped in local soil, pine needles, and raw clay embedded inside a deadwood pile."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-04.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "04 · THE RING",
+          "caption": "THE RING — Historical Ifö factory ceramic ring integrated with local soil and crushed ceramic remnants in low-lying vegetation."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-05.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "05 · THE COLUMN",
+          "caption": "THE COLUMN — Vertical ecological cluster formed from local raw clay, crushed reed stems, and soil emerging from ground flora."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-06.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "06 · THE SPHERE",
+          "caption": "THE SPHERE — Hanging organic shelter composed of local raw clay, firepit carbon, reed flower debris, and soil suspended on tree branches."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-07.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "07 · SITE OVERVIEW",
+          "caption": "Ceramic Landfill, Ifö Center (Bromölla, Sweden) — Post-industrial meadow where six micro-habitats integrate with spontaneous flora."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-08.webp",
+          "width": 1174,
+          "height": 1562,
+          "section": "08 · EXHIBITION MAP",
+          "caption": "EXHIBITION MAP — What If Nature Comes First? Visitor trail across all six micro-habitats at Ifö Center Ceramic Landfill."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-09.webp",
+          "width": 1800,
+          "height": 1350,
+          "section": "09 · EXHIBITION & MATERIAL TESTS",
+          "caption": "SPARK Architectural Residency 2026 Results Exhibition — Plinth displaying 17 soil-carbon-ceramic gradation tests, reeds, and habitat prototypes."
+        },
+        {
+          "src": "assets/images/crafting-ecologies-10.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "10 · WASTE LOCATION & PROCESS",
+          "caption": "On-site material harvesting — Firepit charcoal and historical ceramic landfill fragments collected for zero-kiln habitat fabrication."
+        }
+      ],
+      "images": [
+        "assets/images/crafting-ecologies-01.webp",
+        "assets/images/crafting-ecologies-02.webp",
+        "assets/images/crafting-ecologies-03.webp",
+        "assets/images/crafting-ecologies-04.webp",
+        "assets/images/crafting-ecologies-05.webp",
+        "assets/images/crafting-ecologies-06.webp",
+        "assets/images/crafting-ecologies-07.webp",
+        "assets/images/crafting-ecologies-08.webp",
+        "assets/images/crafting-ecologies-09.webp",
+        "assets/images/crafting-ecologies-10.webp"
+      ],
+      "microHabitats": [
+        {
+          "code": "01",
+          "name": "THE STONES",
+          "location": "On top of a natural moss-covered boulder",
+          "materials": "Historical ceramic remnants in varying proportions, local soil, local raw clay",
+          "slideIndex": 0
+        },
+        {
+          "code": "02",
+          "name": "THE TOWER",
+          "location": "Among the ground vegetation",
+          "materials": "Carbon, local soil, reed, local raw clay",
+          "slideIndex": 1
+        },
+        {
+          "code": "03",
+          "name": "THE NEST",
+          "location": "Within a complex pile of deadwood",
+          "materials": "On-site collected branches, local soil, pine tree leaves, local raw clay",
+          "slideIndex": 2
+        },
+        {
+          "code": "04",
+          "name": "THE RING",
+          "location": "In low-lying ground vegetation",
+          "materials": "Local soil, historical ceramic remnants, ceramic rings from the Ifö factory",
+          "slideIndex": 3
+        },
+        {
+          "code": "05",
+          "name": "THE COLUMN",
+          "location": "Among the ground vegetation",
+          "materials": "Local raw clay, crushed reed stems, local soil",
+          "slideIndex": 4
+        },
+        {
+          "code": "06",
+          "name": "THE SPHERE",
+          "location": "Hanging on tree branches",
+          "materials": "Local raw clay, firepit carbon, reed flower debris, local soil",
+          "slideIndex": 5
+        }
+      ],
+      "materialSchedule": {
+        "title": "Material Schedule — Ifö Center Ceramic Landfill",
+        "image": "assets/images/crafting-ecologies-material-schedule.webp",
+        "imageWidth": 1503,
+        "imageHeight": 1800,
+        "note": "Cataloged organic waste streams, harvesting sites, and 17 clay/soil/waste gradation test tiles (spelling standardized to Organic Waste, Waste Location, Material Test).",
+        "organicWaste": [
+          {
+            "code": "01",
+            "name": "Reed Blade",
+            "note": "Dried golden reed blade harvested along wetland edge"
+          },
+          {
+            "code": "02",
+            "name": "Reed Culm",
+            "note": "Hollow dried reed stems crushed as tensile reinforcement"
+          },
+          {
+            "code": "03",
+            "name": "Pine Tree Leaf",
+            "note": "Fallen pine needles mixed as organic cob binder"
+          },
+          {
+            "code": "04",
+            "name": "Sticks",
+            "note": "Collected deadwood twigs for primitive timber framing"
+          },
+          {
+            "code": "05",
+            "name": "Reed Flower",
+            "note": "Feathery reed flower debris for lightweight porous volume"
+          },
+          {
+            "code": "06",
+            "name": "Reed Blade",
+            "note": "Fresh green lakeside reed blade tested for fiber flexibility"
+          },
+          {
+            "code": "07",
+            "name": "Ceramic Waste",
+            "note": "Crushed historical Ifö factory porcelain fragments"
+          },
+          {
+            "code": "08",
+            "name": "Charcoal",
+            "note": "On-site firepit carbon granules for dark base gradation"
+          }
+        ],
+        "wasteLocation": [
+          {
+            "code": "01",
+            "name": "Ceramic Landfill",
+            "note": "Moss-covered historical Ifö porcelain dump"
+          },
+          {
+            "code": "02",
+            "name": "Fire Place",
+            "note": "Open firepit carbon and charcoal ash deposit"
+          },
+          {
+            "code": "03",
+            "name": "Reed Under Pine Tree",
+            "note": "Fallen pine needle & reed litter along woodland path"
+          },
+          {
+            "code": "04",
+            "name": "Reed from Lakeside",
+            "note": "Lakeshore reed stand bordering Ifö Center"
+          },
+          {
+            "code": "05",
+            "name": "Tree Sticks",
+            "note": "Fallen woodland branches and deadwood thickets"
+          }
+        ],
+        "materialTest": {
+          "matrixOrder": [
+            [
+              9,
+              14,
+              10,
+              6,
+              1
+            ],
+            [
+              13,
+              15,
+              11,
+              7,
+              3
+            ],
+            [
+              17,
+              16,
+              12,
+              8,
+              2
+            ]
+          ],
+          "columnHeaders": [
+            "Charcoal / Carbon",
+            "Ceramic Waste",
+            "Reed Fiber",
+            "Pine & Soil",
+            "Local Raw Clay"
+          ],
+          "samples": [
+            {
+              "sample": 1,
+              "family": "Local Raw Clay",
+              "matrixCell": "R1 · C5",
+              "note": "Pure local raw clay baseline control"
+            },
+            {
+              "sample": 2,
+              "family": "Local Raw Clay",
+              "matrixCell": "R3 · C5",
+              "note": "Raw clay blended with fine landfill earth"
+            },
+            {
+              "sample": 3,
+              "family": "Local Raw Clay",
+              "matrixCell": "R2 · C5",
+              "note": "Raw clay with medium local soil aggregate"
+            },
+            {
+              "sample": 4,
+              "family": "Studio Trial",
+              "matrixCell": "Archive",
+              "note": "Intermediate clay-soil shrinkage trial (off-grid)"
+            },
+            {
+              "sample": 5,
+              "family": "Studio Trial",
+              "matrixCell": "Archive",
+              "note": "Intermediate organic binder test (off-grid)"
+            },
+            {
+              "sample": 6,
+              "family": "Pine & Soil",
+              "matrixCell": "R1 · C4",
+              "note": "Low pine-needle ratio in pale raw clay"
+            },
+            {
+              "sample": 7,
+              "family": "Pine & Soil",
+              "matrixCell": "R2 · C4",
+              "note": "Medium dark soil & pine leaf composite"
+            },
+            {
+              "sample": 8,
+              "family": "Pine & Soil",
+              "matrixCell": "R3 · C4",
+              "note": "High pine-needle & twig mulch ratio (The Nest)"
+            },
+            {
+              "sample": 9,
+              "family": "Charcoal / Carbon",
+              "matrixCell": "R1 · C1",
+              "note": "Low firepit charcoal gradation in raw clay"
+            },
+            {
+              "sample": 10,
+              "family": "Reed Fiber",
+              "matrixCell": "R1 · C3",
+              "note": "Light chopped reed blade reinforcement"
+            },
+            {
+              "sample": 11,
+              "family": "Reed Fiber",
+              "matrixCell": "R2 · C3",
+              "note": "Dense crushed reed culm composite (The Column)"
+            },
+            {
+              "sample": 12,
+              "family": "Reed Fiber",
+              "matrixCell": "R3 · C3",
+              "note": "High reed flower & culm mix (The Tower summit)"
+            },
+            {
+              "sample": 13,
+              "family": "Charcoal / Carbon",
+              "matrixCell": "R2 · C1",
+              "note": "Medium charcoal & local soil structural mix"
+            },
+            {
+              "sample": 14,
+              "family": "Ceramic Waste",
+              "matrixCell": "R1 · C2",
+              "note": "Fine crushed historical ceramic remnants in clay"
+            },
+            {
+              "sample": 15,
+              "family": "Ceramic Waste",
+              "matrixCell": "R2 · C2",
+              "note": "Medium-coarse ceramic aggregate + local soil"
+            },
+            {
+              "sample": 16,
+              "family": "Ceramic Waste",
+              "matrixCell": "R3 · C2",
+              "note": "High historical ceramic fragment ratio (The Stones / The Ring)"
+            },
+            {
+              "sample": 17,
+              "family": "Charcoal / Carbon",
+              "matrixCell": "R3 · C1",
+              "note": "Maximum charcoal & soil base density (The Tower base / The Sphere)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "illuminated-spirit",
+      "title": "ILLUMINATED SPIRIT",
+      "subtitle": "Shiroishi Zao AIR Residency — Wood, 3D Washi Paper & Light",
+      "year": "2026",
+      "category": "sculpture",
+      "primarySection": "sculpture",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Residency: Shiroishi Zao 2026",
+      "location": "Togatta, Shiroishi Zao, Miyagi, Japan",
+      "status": "exhibited",
+      "featured": true,
+      "hiddenInGrid": false,
+      "childWorks": [
+        "breath-of-the-waterfall",
+        "liquid-soul",
+        "radiant-bond"
+      ],
+      "materials": [
+        "Reclaimed Wood",
+        "Charred Wood",
+        "3D Formed Washi Paper",
+        "LED Lighting"
+      ],
+      "awards": [
+        "ILLUMINATED SPIRIT — AIR Results Exhibition (2026)"
+      ],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/illuminated-spirit/hd-exhibition-01.webp",
+      "summary": "A trio of wood-and-washi sculptures developed during Paul Chung's residency at Shiroishi Zao—exploring breath, spirit, traditional Japanese joinery, and luminous paper craft.",
+      "description": [
+        "During his residency at Shiroishi Zao, Paul Chung explored the symbiotic relationship between wood and washi paper—two materials deeply rooted in Japanese craft tradition. Through hand carving, surface charring, 3D pulp forming, and integrated LED light, the residency culminated in three independent sculptures responding to the forests, waterfalls, and daily rhythm of light in Togatta.",
+        "Select any of the three individual works below—Breath of the Waterfall (滝の息吹き), Liquid Soul (木漏れ灯), and Radiant Bond (光契)—to view full high-resolution studio documentation, sketches, dimensions, and woodcraft specifications."
+      ],
+      "specs": {
+        "typology": "Luminous Wood & Washi Sculpture Series (3 Works)",
+        "worksIncluded": "Breath of the Waterfall (滝の息吹き), Liquid Soul (木漏れ灯), Radiant Bond (光契)",
+        "fabrication": "Hand wood carving, surface charring, Japanese mortise-tenon joinery, 3D molded washi pulp, ambient LED"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Local Japanese reclaimed timber & charred wood",
+        "origin": "Shiroishi Zao, Miyagi Prefecture, Japan",
+        "joinery": "Subtractive carving, charred channel framing & reinterpreted mortise-and-tenon (tsugite)",
+        "sustainability": "Reclaimed local timber stock paired with hand-beaten Japanese washi fibers"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Flagship craft-meets-architecture residency series suited for international galleries, lighting sculpture exhibitions, and craft biennials.",
+        "touringAdaptability": "All three sculptures are plinth-scale and cratable as a unified exhibition trio or individually.",
+        "mediaStatus": "High-resolution 1800px exhibition & residency process documentation active."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/illuminated-spirit/hd-exhibition-01.webp",
+          "width": 1800,
+          "height": 1148,
+          "section": "Exhibition View",
+          "caption": "ILLUMINATED SPIRIT — Full trio (Breath of the Waterfall, Radiant Bond, Liquid Soul) exhibited at Shiroishi Zao AIR Results Exhibition."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-process-01.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "Residency Process",
+          "caption": "Material preparation and wood-washi craft studio work in Shiroishi Zao."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-process-02.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "Residency Process",
+          "caption": "Hand-carving and surface experimentation during residency."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-process-03.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "Residency Process",
+          "caption": "3D washi pulp forming and joinery fitting."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-process-04.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "Residency Process",
+          "caption": "Studio lighting integration and translucency test."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-process-05.webp",
+          "width": 1350,
+          "height": 1800,
+          "section": "Residency Process",
+          "caption": "Final pre-exhibition illumination check."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-exhibition-poster.webp",
+          "width": 800,
+          "height": 1133,
+          "section": "Exhibition View",
+          "caption": "ILLUMINATED SPIRIT — AIR Results Exhibition poster."
+        }
+      ]
+    },
+    {
+      "slug": "breath-of-the-waterfall",
+      "title": "BREATH OF THE WATERFALL",
+      "subtitle": "滝の息吹き · ILLUMINATED SPIRIT Series",
+      "series": "illuminated-spirit",
+      "year": "2026",
+      "category": "sculpture",
+      "primarySection": "sculpture",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Residency: Shiroishi Zao 2026",
+      "location": "Togatta, Shiroishi Zao, Miyagi, Japan",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Charred Wood",
+        "Washi Paper"
+      ],
+      "awards": [
+        "ILLUMINATED SPIRIT — AIR Results Exhibition (2026)"
+      ],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/illuminated-spirit/hd-breath-01.webp",
+      "summary": "Inspired by a mountain waterfall near Togatta, fusing charred wood with textured translucent washi paper that captures the carved water flow beneath.",
+      "description": [
+        "Created spontaneously during the Shiroishi Zao Artist-in-Residence program as part of the ILLUMINATED SPIRIT series, Breath of the Waterfall (滝の息吹き) translates the acoustic and visual force of a nearby mountain waterfall into tactile form.",
+        "Drawing from local Japanese washi-making traditions, a veil of textured translucent paper bridges two deeply charred timber flanks—creating an intimate interplay between solidity and fluidity, memory and movement."
+      ],
+      "specs": {
+        "typology": "Charred Wood & Washi Sculpture",
+        "series": "ILLUMINATED SPIRIT (2 of 3)",
+        "fabrication": "Hand-carved & surface-charred timber (yakisugi technique), handmade textured washi paper",
+        "dimensions": "0.25m (L) × 0.05m (W) × 0.30m (H)"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Charred local Japanese timber",
+        "origin": "Shiroishi Zao, Miyagi Prefecture, Japan",
+        "joinery": "Carved waterfall channel bridged with tensioned handmade washi skin",
+        "sustainability": "Natural surface charring without synthetic pigments; local paper fibers"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Strong sculptural dialogue between blackened timber materiality and delicate Japanese papermaking.",
+        "touringAdaptability": "Plinth scale; lightweight and easily crated for gallery exhibitions.",
+        "mediaStatus": "Part of the 3-work ILLUMINATED SPIRIT residency series."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/illuminated-spirit/hd-breath-01.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Breath of the Waterfall (滝の息吹き) — Charred wood fused with textured handmade washi."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-breath-02.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Three-quarter studio view revealing carved water-flow contour."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-breath-sk.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Original concept sketch — Breath of the Waterfall."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-exhibition-01.webp",
+          "width": 1800,
+          "height": 1148,
+          "caption": "Exhibited in the ILLUMINATED SPIRIT trio at Shiroishi Zao AIR Results Exhibition."
+        }
+      ],
+      "hiddenInGrid": true
+    },
+    {
+      "slug": "liquid-soul",
+      "title": "LIQUID SOUL",
+      "subtitle": "木漏れ灯 · ILLUMINATED SPIRIT Series",
+      "series": "illuminated-spirit",
+      "year": "2026",
+      "category": "sculpture",
+      "primarySection": "sculpture",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Residency: Shiroishi Zao 2026",
+      "location": "Togatta, Shiroishi Zao, Miyagi, Japan",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Wood",
+        "3D Formed Washi Paper",
+        "LED Lighting"
+      ],
+      "awards": [
+        "ILLUMINATED SPIRIT — AIR Results Exhibition (2026)"
+      ],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/illuminated-spirit/hd-liquid-01.webp",
+      "summary": "A sculptural exploration of fluidity and light—carved from a single block of timber and infused with 3D-formed washi pulp whose embedded LED responds gently to natural light.",
+      "description": [
+        "Created during the Shiroishi Zao Artist-in-Residence program as part of the ILLUMINATED SPIRIT series, Liquid Soul (木漏れ灯) visualizes the 'soul' of the tree flowing outward from solid timber.",
+        "Carved from a single piece of wood and infused with three-dimensional hand-formed washi paper pulp, an embedded LED responds sensitively to surrounding daylight—establishing a quiet dialogue between internal glow and the forest rhythm of Togatta."
+      ],
+      "specs": {
+        "typology": "Luminous Wood & Washi Sculpture",
+        "series": "ILLUMINATED SPIRIT (1 of 3)",
+        "fabrication": "Single-block hand wood carving, 3D formed washi pulp, ambient LED",
+        "dimensions": "0.30m (L) × 0.30m (W) × 0.30m (H)"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Local Japanese timber block",
+        "origin": "Shiroishi Zao, Miyagi Prefecture, Japan",
+        "joinery": "Subtractive hand carving interlocking with 3D molded washi pulp",
+        "sustainability": "Local timber stock paired with traditional handmade washi fibers"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Gallery-scale luminous woodcraft sculpture suited for craft biennials, lighting design exhibitions, and Asian craft residencies.",
+        "touringAdaptability": "Plinth scale; easily crated with low-voltage LED power.",
+        "mediaStatus": "Part of the 3-work ILLUMINATED SPIRIT residency series."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/illuminated-spirit/hd-liquid-01.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Liquid Soul (木漏れ灯) — Single-block carved timber infused with 3D-formed washi pulp."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-liquid-02.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Front studio elevation showing luminous pulp flowing through wood grain."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-liquid-03.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Side angle detail of carved timber and molded washi junction."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-liquid-sk.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Original concept sketch — Liquid Soul."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-exhibition-01.webp",
+          "width": 1800,
+          "height": 1148,
+          "caption": "Exhibited in the ILLUMINATED SPIRIT trio at Shiroishi Zao AIR Results Exhibition."
+        }
+      ],
+      "hiddenInGrid": true
+    },
+    {
+      "slug": "radiant-bond",
+      "title": "RADIANT BOND",
+      "subtitle": "光契 · ILLUMINATED SPIRIT Series",
+      "series": "illuminated-spirit",
+      "year": "2026",
+      "category": "sculpture",
+      "primarySection": "sculpture",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Residency: Shiroishi Zao 2026",
+      "location": "Togatta, Shiroishi Zao, Miyagi, Japan",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Reclaimed Wood",
+        "3D Formed Washi Paper",
+        "LED Lighting"
+      ],
+      "awards": [
+        "ILLUMINATED SPIRIT — AIR Results Exhibition (2026)"
+      ],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/illuminated-spirit/hd-radiant-01.webp",
+      "summary": "The culmination of the Shiroishi Zao residency—reinterpreting traditional Japanese mortise-and-tenon joinery by transforming one interlocking half into a luminous reclaimed washi element.",
+      "description": [
+        "The culmination of the Shiroishi Zao Artist-in-Residence program within the ILLUMINATED SPIRIT series, Radiant Bond (光契) reinterprets traditional Japanese wood joinery by transforming half of a mortise-and-tenon joint into a glowing 3D-formed washi volume.",
+        "Crafted exclusively from reclaimed materials, the sculpture explores the threshold between solid and void, heritage joinery and material innovation, opaque timber mass and warm ambient light."
+      ],
+      "specs": {
+        "typology": "Luminous Joinery Sculpture",
+        "series": "ILLUMINATED SPIRIT (3 of 3)",
+        "fabrication": "Reclaimed timber mortise-and-tenon joinery, 3D molded speckled washi paper, integrated LED",
+        "dimensions": "0.10m (L) × 0.05m (W) × 0.40m (H)"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Reclaimed Japanese timber offcut",
+        "origin": "Shiroishi Zao, Miyagi Prefecture, Japan",
+        "joinery": "Traditional Japanese mortise-and-tenon (tsugite) interlocked with 3D-formed washi counterpart",
+        "sustainability": "100% reclaimed timber and hand-beaten local washi fibers"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Signature bridge between architectural joinery heritage and contemporary luminous object design.",
+        "touringAdaptability": "Plinth/tabletop scale; ideal for gallery showcases and collectible lighting commissions.",
+        "mediaStatus": "Part of the 3-work ILLUMINATED SPIRIT residency series."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/illuminated-spirit/hd-radiant-01.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Radiant Bond (光契) — Traditional Japanese mortise-and-tenon joinery reinterpreted in reclaimed wood and luminous washi."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-radiant-02.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Vertical profile highlighting speckled 3D-formed washi interlocking with timber."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-radiant-03.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Front elevation detail of mortise-tenon transition."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-radiant-04.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Evening illumination study demonstrating ambient LED glow through washi."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-radiant-sk.webp",
+          "width": 1286,
+          "height": 1800,
+          "caption": "Original joinery and lighting sketch — Radiant Bond."
+        },
+        {
+          "src": "assets/images/illuminated-spirit/hd-exhibition-01.webp",
+          "width": 1800,
+          "height": 1148,
+          "caption": "Exhibited in the ILLUMINATED SPIRIT trio at Shiroishi Zao AIR Results Exhibition."
+        }
+      ],
+      "hiddenInGrid": true
+    },
+    {
+      "slug": "synchronisation",
+      "title": "Island Synchronisation",
+      "subtitle": "Floating Sand-Cast Habitats in Chi Ma Wan",
+      "year": "2023",
+      "category": "spatial",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Inter-Island Festival · Golden Pin & DFA Silver",
+      "location": "Chi Ma Wan, Lantau Island, Hong Kong",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Concrete",
+        "Recycled Plastic",
+        "Sand-Casting"
+      ],
+      "awards": [
+        "2025 Good Design Award (Built Environment / Installation Design)",
+        "2025 DFA Design for Asia Awards — Silver Award (Spatial Design)",
+        "2025 Golden Pin Design Award — Mark Winner (Spatial Design)"
+      ],
+      "youtubeUrl": "https://youtu.be/uNtIgNSGQUo",
+      "coverImage": "assets/images/synchronisation/20261210_art_profolio_p03_img01.webp",
+      "summary": "Floating rock-like land-art structures crafted from low-tech concrete paste, sand-casting, and recycled plastic bottles, evolving over months into living marine habitats for algae, crabs, and seabirds.",
+      "description": [
+        "Island Synchronisation investigates time, nature, and coexistence along the coastline of Chi Ma Wan, Hong Kong. Questioning the hard boundary between urban construction and marine ecosystems, the project proposes buoyant, hand-formed island structures that serve simultaneously as resting points for divers and fishing villagers and as shelters for marine wildlife.",
+        "Using low-tech concrete paste, raw beach sand-casting, and collected recycled plastic bottles for buoyancy, the hand-crafted surfaces retain irregular textures. As currents shift the floating rocks into place, months of tidal exposure tint them with green algae and sea life—blurring the boundary between human craft and nature."
+      ],
+      "specs": {
+        "typology": "Coastal Land Art & Ecological Marine Installation",
+        "fabrication": "On-site sand-casting, low-tech concrete shell, recycled PET bottle buoyancy core",
+        "duration": "Multi-month tidal weathering & ecological colonization"
+      },
+      "woodMeta": {
+        "hasWood": false,
+        "species": null,
+        "origin": "Chi Ma Wan coastline (sand & marine plastic collected locally)",
+        "joinery": "Hand-molded monolithic shell over buoyant plastic core",
+        "sustainability": "Upcycled coastal plastic bottles; functions as artificial tidal micro-reef"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Flagship credential for international spatial design awards, coastal art festivals, ecological/climate residencies, and public art commissions.",
+        "touringAdaptability": "Can be co-built with local communities through participatory coastal workshops.",
+        "mediaStatus": "PDF WebP placeholders active; film documentation embedded via YouTube."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p03_img01.webp",
+          "width": 615,
+          "height": 499,
+          "caption": "Floating concrete-and-plastic island structures serving as resting spots off Chi Ma Wan."
+        },
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p04_img01.webp",
+          "width": 615,
+          "height": 794,
+          "caption": "Months later — green marine algae colonizing the sand-cast concrete surface."
+        },
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p03_img03.webp",
+          "width": 448,
+          "height": 364,
+          "caption": "Close-up of tidal weathering and organic texture growth."
+        },
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p04_img02.webp",
+          "width": 613,
+          "height": 217,
+          "caption": "Island structures settled in open water."
+        },
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p04_img03.webp",
+          "width": 612,
+          "height": 256,
+          "caption": "Cast rock forms lined along Chi Ma Wan shore before launch."
+        },
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p03_img02.webp",
+          "width": 219,
+          "height": 135,
+          "caption": "On-site hand sand-casting workshop on the beach."
+        },
+        {
+          "src": "assets/images/synchronisation/20261210_art_profolio_p03_img04.webp",
+          "width": 242,
+          "height": 183,
+          "caption": "Wide coastal view of floating modules."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "hz-lab",
+      "title": "Hz Lab",
+      "subtitle": "Interactive Acoustic Installation & Collaborative Sound Instrument",
+      "year": "2024",
+      "category": "spatial",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "PMQ deTour 2024 · Hong Kong",
+      "location": "PMQ, Central, Hong Kong",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Brass",
+        "Wood",
+        "Steel Cables & Electronics"
+      ],
+      "awards": [
+        "PMQ deTour 2024 Featured Installation"
+      ],
+      "youtubeUrl": "https://youtu.be/XXxHjRWVF5Y",
+      "coverImage": "assets/images/hz-lab/20261210_art_profolio_p10_img02.webp",
+      "summary": "A multi-station architectural sound instrument built from brass tubes, timber resonance boxes, and tensioned cables, inviting strangers and musicians into shared sonic collaboration.",
+      "description": [
+        "Displayed at PMQ deTour 2024, Hz Lab celebrates music's essence in shared moments rather than virtuoso instruments. Composed of modular wooden resonator bases supporting angled brass tubes and tensioned strings, the installation turns a gallery room into a collective acoustic apparatus.",
+        "Through 'Hz Lab - On AIR', two groups of musicians premiered live performances on the structure, while everyday visitors were invited to strike, bow, and pluck the shared frame—fostering spontaneous listening and community in a fragmented urban environment."
+      ],
+      "specs": {
+        "typology": "Interactive Sound & Spatial Installation",
+        "performance": "Hz Lab - On AIR live music performance with two musician ensembles",
+        "structure": "Modular timber acoustic boxes, brass resonators, tensioned cords, contact pickups"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Plywood acoustic boxes & hardwood strikers",
+        "origin": "Fabricated in DOJO Studio, Kwai Chung, Hong Kong",
+        "joinery": "Demountable modular wooden bases with hardware clamps for brass masts",
+        "sustainability": "Modular design allows flat-pack transport and reassembly for touring"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Excellent for sound art festivals, design weeks, participatory museum programs, and acoustic spatial commissions.",
+        "touringAdaptability": "Modular base units designed for rapid gallery setup and live performance activation.",
+        "mediaStatus": "Live performance video embedded via YouTube."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/hz-lab/20261210_art_profolio_p10_img02.webp",
+          "width": 613,
+          "height": 795,
+          "caption": "Close-up of brass resonators, tensioned strings, and acoustic hardware."
+        },
+        {
+          "src": "assets/images/hz-lab/20261210_art_profolio_p10_img01.webp",
+          "width": 449,
+          "height": 299,
+          "caption": "Full modular array installed at PMQ deTour 2024."
+        },
+        {
+          "src": "assets/images/hz-lab/20261210_art_profolio_p11_img01.webp",
+          "width": 615,
+          "height": 795,
+          "caption": "Playing the angled brass pipes during sound activation."
+        },
+        {
+          "src": "assets/images/hz-lab/20261210_art_profolio_p11_img02.webp",
+          "width": 312,
+          "height": 208,
+          "caption": "Hz Lab - On AIR — collaborative performance with musicians."
+        },
+        {
+          "src": "assets/images/hz-lab/20261210_art_profolio_p11_img03.webp",
+          "width": 312,
+          "height": 208,
+          "caption": "Hands-on multi-player sound interaction detail."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "elder",
+      "title": "Elder",
+      "subtitle": "JONO (2021) — Bionic Kinetic Timber Installation",
+      "year": "2021",
+      "category": "spatial",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "PMQ deTour 2021 · Hong Kong",
+      "location": "PMQ, Central, Hong Kong",
+      "status": "exhibited",
+      "featured": true,
+      "materials": [
+        "Reclaimed Timber",
+        "Industrial Hardware & Cables",
+        "Gravel"
+      ],
+      "awards": [
+        "PMQ deTour 2021 Featured Installation"
+      ],
+      "youtubeUrl": "https://youtu.be/pJZP55AcdAc",
+      "coverImage": "assets/images/elder/20261210_art_profolio_p12_img01.webp",
+      "summary": "A bionic kinetic installation mimicking skeletal joints with sculpted abandoned wood and cable tendons, slowly shifting posture and inscribing traces of time into a gravel bed.",
+      "description": [
+        "Displayed at PMQ deTour 2021 under the title JONO / ELDER, this bionic art installation explores whether the load-bearing and shaping functions of living bones and joints can be translated into spatial craft.",
+        "Sculpted from abandoned timber to form organic articulating joint endpoints, the wooden skeleton is linked with tensioned industrial cables and hardware acting as tendons and muscles. Over the course of the exhibition, its slow rhythmic movement drags across the white gravel foundation—leaving physical traces of a living body's passage through time."
+      ],
+      "specs": {
+        "typology": "Kinetic Bionic Sculpture & Spatial Installation",
+        "seriesCode": "JONO (2021)",
+        "mechanism": "Hand-carved timber ball-and-socket joints, braided steel cables, motorized tension system"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Abandoned / salvaged local hardwood",
+        "origin": "Reclaimed timber in Hong Kong",
+        "joinery": "Hand-sculpted bionic skeletal endpoints articulated with steel wire tendons",
+        "sustainability": "Gives structural second life to discarded urban timber"
+      },
+      "notesForCalls": {
+        "curatorialFit": "High visual impact for kinetic art biennials, craft-technology dialogues, and architectural exhibition proposals.",
+        "touringAdaptability": "Requires flat floor bed (gravel/sand tray) and concealed motor power; modular rib assembly.",
+        "mediaStatus": "Includes highest-resolution PDF hero image (1226x795) plus YouTube motion documentation."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/elder/20261210_art_profolio_p12_img01.webp",
+          "width": 1226,
+          "height": 795,
+          "caption": "Elder installed at PMQ deTour 2021 — full skeletal timber array resting on white gravel."
+        },
+        {
+          "src": "assets/images/elder/20261210_art_profolio_p13_img01.webp",
+          "width": 387,
+          "height": 255,
+          "caption": "Long-exposure view revealing kinetic motion and rhythmic traces drawn across the gravel foundation."
+        },
+        {
+          "src": "assets/images/elder/20261210_art_profolio_p13_img02.webp",
+          "width": 334,
+          "height": 271,
+          "caption": "Row of sculpted timber joints anchored in parallel sequence."
+        },
+        {
+          "src": "assets/images/elder/20261210_art_profolio_p13_img03.webp",
+          "width": 367,
+          "height": 234,
+          "caption": "Detail of hand-carved wood joint and industrial cable tendon connection."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "dancing-with-the-light",
+      "title": "Dancing with the Light",
+      "subtitle": "AIR23 (2021) — Soft-Robotics Inflatable Light Installation",
+      "year": "2021",
+      "category": "spatial",
+      "tracks": [
+        "residencies"
+      ],
+      "contextBadge": "PMQ deTour 2021 · Hong Kong",
+      "location": "PMQ, Central, Hong Kong",
+      "status": "exhibited",
+      "featured": false,
+      "materials": [
+        "Inflatable Fabric",
+        "LED Lighting",
+        "Soft Robotics & Sensors"
+      ],
+      "awards": [
+        "PMQ deTour 2021 Installation"
+      ],
+      "youtubeUrl": "https://youtu.be/s7g9eHB0dKk",
+      "coverImage": "assets/images/dancing-with-the-light/20261210_art_profolio_p01_img01.webp",
+      "summary": "Fifteen glowing soft-robotic inflatable limbs arranged in a three-layered star formation, breathing and shifting illumination in response to programmed air pumps and interactive sensors.",
+      "description": [
+        "Displayed at PMQ deTour 2021 (AIR23), Dancing with the Light investigates soft robotics through lightweight stitched air structures. Fifteen pleated, glowing inflatable-motion components are suspended in a three-layered radial composition.",
+        "Driven by programmed air pumps, interactive sensors, and internal LEDs, adjustable airflow curls and extends each translucent limb in coordinated waves—transforming air pressure into a living choreography of light and shadow."
+      ],
+      "specs": {
+        "typology": "Interactive Soft-Robotics & Light Installation",
+        "seriesCode": "AIR23 (2021)",
+        "system": "15 inflatable pleated fabric actuators, programmed air pumps, interactive sensors, integrated LEDs"
+      },
+      "woodMeta": {
+        "hasWood": false,
+        "species": null,
+        "origin": "Fabricated in Hong Kong",
+        "joinery": "Heat-sealed & stitched pneumatic pleated chambers",
+        "sustainability": "Ultra-lightweight foldable structure with minimal shipping volume"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Strong match for light festivals, interactive media art exhibitions, soft-robotics showcases, and atrium installations.",
+        "touringAdaptability": "Deflates into compact flight cases for easy international touring.",
+        "mediaStatus": "Includes 5 main photos + 30-frame motion sequence study + YouTube video."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/dancing-with-the-light/20261210_art_profolio_p01_img01.webp",
+          "width": 515,
+          "height": 793,
+          "caption": "Glowing pleated inflatable limbs curling under pneumatic actuation."
+        },
+        {
+          "src": "assets/images/dancing-with-the-light/20261210_art_profolio_p15_img02.webp",
+          "width": 614,
+          "height": 794,
+          "caption": "Close-up of translucent geometric air chambers lit from within."
+        },
+        {
+          "src": "assets/images/dancing-with-the-light/20261210_art_profolio_p15_img01.webp",
+          "width": 422,
+          "height": 422,
+          "caption": "Underside view of the 15-component three-layered star formation."
+        },
+        {
+          "src": "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img01.webp",
+          "width": 385,
+          "height": 792,
+          "caption": "Hand-scale soft-robotics pneumatic actuator test."
+        },
+        {
+          "src": "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img02.webp",
+          "width": 161,
+          "height": 178,
+          "caption": "Geometry study of bending chamber profiles."
+        }
+      ],
+      "sequenceFrames": [
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img03.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img04.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img05.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img06.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img07.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img08.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img09.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img10.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img11.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img12.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img13.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img14.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img15.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img16.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img17.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img18.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img19.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img20.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img21.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img22.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img23.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img24.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img25.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img26.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img27.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img28.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img29.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img30.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img31.webp",
+        "assets/images/dancing-with-the-light/20261210_art_profolio_p14_img32.webp"
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "shek-lei-stool",
+      "title": "Shek Lei Reclaimed Stool Series",
+      "subtitle": "Recycle Wood Chair — Public & Everyday Timber Furniture",
+      "year": "2025",
+      "category": "furniture",
+      "tracks": [
+        "commissions"
+      ],
+      "contextBadge": "Shek Lei Estate Community Art Project · Hong Kong",
+      "location": "Shek Lei Estate, Kwai Chung, Hong Kong",
+      "status": "completed",
+      "featured": true,
+      "materials": [
+        "Reclaimed Timber",
+        "Powder-Coated Steel"
+      ],
+      "awards": [],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/shek-lei-stool/20261210_product_profolio_p04_img03.webp",
+      "summary": "A family of low stools, backrest chairs, and side tables transforming locally salvaged timber logs into durable public and interior seating paired with slender powder-coated steel frames.",
+      "description": [
+        "Designed for a community art project in Shek Lei Estate, this seating series transforms locally salvaged timber logs into durable, everyday furniture. Pairing raw, heavy wood blocks with minimalist tubular and bent powder-coated steel frames balances organic warmth with weather-ready structural stability.",
+        "Comprising cylindrical log stools, ergonomic backrest chairs, and curved-edge side tables, the series investigates clean mechanical connections that let natural cracks, growth rings, and hand-smoothed timber edges remain the focal point."
+      ],
+      "specs": {
+        "typology": "Public & Residential Timber Furniture Series",
+        "pieces": "Low Log Stool, Log Backrest Stool, Tubular Steel Dining/Accent Chair, Curved-Edge Side Table",
+        "finish": "Natural exterior oil on salvaged timber, matte charcoal powder-coated steel"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Locally salvaged Hong Kong urban timber logs",
+        "origin": "Salvaged felled trees in Hong Kong",
+        "joinery": "Precision steel-to-timber mechanical brackets & curved-edge flush transitions",
+        "sustainability": "Honors neighborhood tree memory; zero virgin hardwood harvested"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Strong reference for public realm furniture commissions, estate revitalization projects, hospitality seating, and circular timber R&D.",
+        "touringAdaptability": "Available for bespoke edition commissioning in Kwai Chung studio.",
+        "mediaStatus": "11 product & technical wireframe WebP images loaded."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p03_img02.webp",
+          "width": 613,
+          "height": 345,
+          "caption": "Full Shek Lei Reclaimed Stool Series lineup — side table, chair, backrest log stool, and low stool."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p04_img03.webp",
+          "width": 543,
+          "height": 720,
+          "caption": "Close-up detail showing smooth curved reclaimed timber meeting matte black bent steel."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p03_img03.webp",
+          "width": 336,
+          "height": 392,
+          "caption": "Salvaged log low stool in outdoor lounge setting."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p03_img04.webp",
+          "width": 341,
+          "height": 298,
+          "caption": "Tubular steel backrest chair with solid reclaimed wood seat."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p04_img01.webp",
+          "width": 336,
+          "height": 392,
+          "caption": "Side table combining heavy curved timber block with folded steel legs."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p04_img02.webp",
+          "width": 341,
+          "height": 298,
+          "caption": "Heavy log stool with minimalist curved metal backrest."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p03_img01.webp",
+          "width": 277,
+          "height": 208,
+          "caption": "Series grouped in interior setting."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p03_img05.webp",
+          "width": 156,
+          "height": 230,
+          "caption": "3D wireframe study — tubular chair frame."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p04_img04.webp",
+          "width": 151,
+          "height": 188,
+          "caption": "Elevation drawing — log backrest stool."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p04_img05.webp",
+          "width": 155,
+          "height": 198,
+          "caption": "Isometric wireframe — side table steel support."
+        },
+        {
+          "src": "assets/images/shek-lei-stool/20261210_product_profolio_p03_img06.webp",
+          "width": 156,
+          "height": 147,
+          "caption": "Elevation study — low log stool."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "wood-chip-terrazzo",
+      "title": "Wood-Chip Terrazzo Table & Outdoor Bench",
+      "subtitle": "Zero-Waste Timber Offcut Terrazzo Furniture",
+      "year": "2025",
+      "category": "furniture",
+      "tracks": [
+        "commissions"
+      ],
+      "contextBadge": "Shek Lei Estate Public Art Initiative · Hong Kong",
+      "location": "Shek Lei Estate, Kwai Chung, Hong Kong",
+      "status": "completed",
+      "featured": true,
+      "materials": [
+        "Reclaimed Timber",
+        "Wood-Chip Terrazzo",
+        "Mineral Binder"
+      ],
+      "awards": [],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p05_img03.webp",
+      "summary": "Communal dining table and weather-resistant outdoor bench that substitute traditional stone aggregates with locally reclaimed woodworking offcuts and chips cast into custom terrazzo.",
+      "description": [
+        "Developed for the Shek Lei Estate public art initiative, this two-part furniture series pushes full-timber upcycling to zero waste by casting workshop offcuts and wood chips into a custom terrazzo composite.",
+        "The Wood-Chip Terrazzo Table embeds the mosaic-like composite tabletop flush inside a rounded solid reclaimed wood frame supported by thick slab legs. Its counterpart, the Outdoor Wood-Chip Terrazzo Bench, casts a monolithic seat flanked by travertine-like textured end caps and cylindrical legs engineered for daily public outdoor weathering."
+      ],
+      "specs": {
+        "typology": "Material R&D Dining Table & Outdoor Public Bench",
+        "pieces": "Wood-Chip Terrazzo Dining Table & Bench Set; Outdoor Wood-Chip Terrazzo Communal Bench",
+        "surface": "Sanded and sealed wood-chip terrazzo composite with reclaimed timber / mineral supports"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Mixed reclaimed timber offcuts, chips & solid salvaged slabs",
+        "origin": "DOJO Studio woodworking waste & Hong Kong salvaged timber",
+        "joinery": "Rounded mitered solid-wood frame inlaying cast terrazzo panel; monolithic outdoor casting",
+        "sustainability": "Zero-waste circular material system converting woodshop offcuts into structural surfaces"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Ideal for sustainable material exhibitions, commercial café/hospitality commissions, and public street furniture tenders.",
+        "touringAdaptability": "Custom dimensions, aggregate palettes, and indoor/outdoor sealers available on commission.",
+        "mediaStatus": "8 images covering both Table (p.05) and Outdoor Bench (p.06)."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p05_img03.webp",
+          "width": 544,
+          "height": 722,
+          "section": "Wood-Chip Terrazzo Table",
+          "caption": "Communal dining table and bench set featuring custom wood-chip terrazzo top and solid slab legs."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p05_img02.webp",
+          "width": 613,
+          "height": 346,
+          "section": "Wood-Chip Terrazzo Table",
+          "caption": "Macro detail of reclaimed wood-chip terrazzo flush-inlaid within rounded solid timber frame."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p05_img01.webp",
+          "width": 277,
+          "height": 274,
+          "section": "Wood-Chip Terrazzo Table",
+          "caption": "Top-down plan view of mosaic wood-grain terrazzo pattern."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p06_img02.webp",
+          "width": 613,
+          "height": 346,
+          "section": "Outdoor Wood-Chip Terrazzo Bench",
+          "caption": "Studio view of monolithic outdoor wood-chip terrazzo communal bench."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p06_img03.webp",
+          "width": 540,
+          "height": 497,
+          "section": "Outdoor Wood-Chip Terrazzo Bench",
+          "caption": "Corner close-up highlighting wood-chip terrazzo transitioning into travertine-like end caps."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p06_img01.webp",
+          "width": 282,
+          "height": 209,
+          "section": "Outdoor Wood-Chip Terrazzo Bench",
+          "caption": "Installed in outdoor public courtyard at Shek Lei Estate."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p06_img05.webp",
+          "width": 410,
+          "height": 107,
+          "section": "Outdoor Wood-Chip Terrazzo Bench",
+          "caption": "Front elevation drawing — bench proportion and cylindrical leg study."
+        },
+        {
+          "src": "assets/images/wood-chip-terrazzo/20261210_product_profolio_p06_img04.webp",
+          "width": 129,
+          "height": 110,
+          "section": "Outdoor Wood-Chip Terrazzo Bench",
+          "caption": "Side elevation study."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "tumbler",
+      "title": "Tumbler",
+      "subtitle": "Single-Path Vase Mode 3D-Printed rPET Rocking Chair",
+      "year": "2024",
+      "category": "furniture",
+      "tracks": [
+        "commissions",
+        "residencies"
+      ],
+      "contextBadge": "Plastic Wood Studio Collaboration · 100% rPET",
+      "location": "Hong Kong",
+      "status": "in-production",
+      "featured": true,
+      "materials": [
+        "Recycled PET (rPET)",
+        "3D Printing"
+      ],
+      "awards": [],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/tumbler/20261210_product_profolio_p07_img03.webp",
+      "summary": "A continuous sculptural rocking chair 3D-printed from 100% locally recycled PET pellets in single-path Vase Mode—eliminating internal infill and supports for a circular, shreddable lifecycle.",
+      "description": [
+        "Tumbler is a 3D-printed rocking chair developed from 100% locally recycled PET (rPET) pellets in collaboration with Hong Kong social enterprise Plastic Wood Studio. Engineered around continuous single-path Vase Mode extrusion, the geometry eliminates internal infill and sacrificial supports, drastically reducing print time and waste.",
+        "Through iterative 1:10 scale studies and full-scale 1:1 robotic extrusion tests, structural stability and overhang limits were resolved into a fluid double-curved shell—establishing a circular lifecycle in which retired chairs can be shredded and reprinted locally."
+      ],
+      "specs": {
+        "typology": "3D-Printed Circular Furniture (Rocking Chair)",
+        "collaborator": "Plastic Wood Studio (Hong Kong)",
+        "process": "Large-format pellet extrusion, continuous single-path Vase Mode, 1:10 & 1:1 prototyping"
+      },
+      "woodMeta": {
+        "hasWood": false,
+        "species": null,
+        "origin": "100% locally recycled PET pellets (Hong Kong)",
+        "joinery": "Monolithic single-wall continuous 3D-printed shell",
+        "sustainability": "Closed-loop mono-material: end-of-life chair can be shredded and re-extruded"
+      },
+      "notesForCalls": {
+        "curatorialFit": "High relevance for circular design exhibitions, digital fabrication showcases, and eco-industrial furniture partnerships.",
+        "touringAdaptability": "In-production prototyping; available for limited-edition runs or custom color/translucent rPET commissions.",
+        "mediaStatus": "8 images including sketches, 1:10 scale series, 1:1 print mockup, and slicer study."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p07_img03.webp",
+          "width": 615,
+          "height": 792,
+          "caption": "Tumbler 1:1 rPET rocking chair in motion."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p08_img04.webp",
+          "width": 526,
+          "height": 681,
+          "caption": "Seated ergonomic test of the continuous double-curved shell."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p08_img03.webp",
+          "width": 540,
+          "height": 383,
+          "caption": "Front elevation showing structural rocking lobes and translucent layer lines."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p07_img01.webp",
+          "width": 244,
+          "height": 265,
+          "caption": "Three-quarter studio profile."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p07_img04.webp",
+          "width": 450,
+          "height": 240,
+          "caption": "Iterative 1:10 scale structural prototypes."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p07_img02.webp",
+          "width": 451,
+          "height": 144,
+          "caption": "Early ergonomic and rocker curvature hand sketches."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p08_img01.webp",
+          "width": 282,
+          "height": 198,
+          "caption": "Large-format 3D print mockup in progress."
+        },
+        {
+          "src": "assets/images/tumbler/20261210_product_profolio_p08_img02.webp",
+          "width": 235,
+          "height": 204,
+          "caption": "Continuous single-path Vase Mode toolpath simulation."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "whale",
+      "title": "WHALE",
+      "subtitle": "Whale Fall — Outdoor Carved Timber Spine Sculpture",
+      "year": "2021",
+      "category": "sculpture",
+      "primarySection": "sculpture",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Sculpture Camp HK · 2021",
+      "location": "Hong Kong",
+      "status": "exhibited",
+      "featured": false,
+      "materials": [
+        "timber"
+      ],
+      "awards": [
+        "2021 Sculpture Camp HK — Whale Fall"
+      ],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/whale/20261210_art_profolio_p17_img03.webp",
+      "summary": "An outdoor skeletal timber sculpture emerging from a wood-chip mound, articulating carved wooden vertebrae and ribs into an arching spine that meditates on ecological decay and renewal.",
+      "description": [
+        "Created for Sculpture Camp HK (2021), WHALE (Whale Fall) rises from a landscaped mound of wood chips as an articulated carved wooden spine arching into the open sky.",
+        "Drawing from the marine phenomenon of whale fall—where a fallen body becomes a long-lived ecosystem on the seabed—each interlocking timber vertebra is hand-carved from salvaged urban logs, celebrating organic structural rhythm and material return to the earth."
+      ],
+      "specs": {
+        "typology": "Outdoor Land Sculpture",
+        "exhibition": "Sculpture Camp HK (2021)",
+        "process": "Direct chainsaw & chisel wood carving, interlocking modular timber vertebrae, wood-chip earth mound"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Salvaged local hardwood logs & wood-chip mulch mound",
+        "origin": "Hong Kong",
+        "joinery": "Interlocking carved timber vertebrae and curved rib segments",
+        "sustainability": "Utilizes salvaged urban logs and site wood-chip byproducts"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Strong sculptural reference for outdoor sculpture parks, ecological land-art biennials, and large-scale timber commissions.",
+        "touringAdaptability": "Modular carved vertebrae structure adaptable to outdoor park or plaza mounds.",
+        "mediaStatus": "3 WebP images converted from sorted_images/Whale/."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/whale/20261210_art_profolio_p17_img03.webp",
+          "width": 615,
+          "height": 792,
+          "caption": "WHALE — Articulated carved wooden spine arching above a wood-chip mound."
+        },
+        {
+          "src": "assets/images/whale/20261210_art_profolio_p17_img01.webp",
+          "width": 375,
+          "height": 250,
+          "caption": "Front view of hand-carved rib and vertebra joinery."
+        },
+        {
+          "src": "assets/images/whale/20261210_art_profolio_p17_img02.webp",
+          "width": 375,
+          "height": 250,
+          "caption": "Side close-up of interlocking timber spine segments."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "wood-sculpture-01",
+      "title": "WOOD SCULPTURE 01",
+      "subtitle": "Hollow Ovoid Hand-Carved Timber Vessel",
+      "year": "2021",
+      "category": "sculpture",
+      "primarySection": "sculpture",
+      "tracks": [
+        "residencies",
+        "commissions"
+      ],
+      "contextBadge": "Studio Wood Carving · Hong Kong",
+      "location": "Kwai Chung, Hong Kong",
+      "status": "completed",
+      "featured": false,
+      "materials": [
+        "timber"
+      ],
+      "awards": [],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/wood-sculpture-01/20261210_art_profolio_p16_img01.webp",
+      "summary": "An intimate ovoid timber sculpture hollowed through a single solid block of wood, revealing continuous flowing grain lines and a light-catching central aperture.",
+      "description": [
+        "WOOD SCULPTURE 01 investigates organic mass and negative space through direct subtractive carving from a single solid timber block.",
+        "Sanded to a tactile satin finish and resting on a turned circular wooden plinth, its funnel-like aperture draws light cleanly through the center of the form—exposing the hidden rings, knots, and living directionality of the wood grain."
+      ],
+      "specs": {
+        "typology": "Studio Timber Sculpture (Plinth Scale)",
+        "process": "Solid-block subtractive wood carving, through-cavity hollowing, hand sanding, turned timber plinth"
+      },
+      "woodMeta": {
+        "hasWood": true,
+        "species": "Solid salvaged hardwood block & turned timber plinth",
+        "origin": "Hong Kong",
+        "joinery": "Monolithic single-block carving resting on circular timber base",
+        "sustainability": "Carved from locally salvaged solid timber stock with natural oil finish"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Gallery-ready tactile wood sculpture suited for craft exhibitions, material studies, and interior object commissions.",
+        "touringAdaptability": "Plinth-scale single piece; easily crated for international gallery shows.",
+        "mediaStatus": "4 WebP images converted from sorted_images/Wood sculpture 01/."
+      },
+      "gallery": [
+        {
+          "src": "assets/images/wood-sculpture-01/20261210_art_profolio_p16_img01.webp",
+          "width": 614,
+          "height": 792,
+          "caption": "Close-up of carved cavity and continuous natural timber grain."
+        },
+        {
+          "src": "assets/images/wood-sculpture-01/20261210_art_profolio_p16_img03.webp",
+          "width": 306,
+          "height": 372,
+          "caption": "Front view resting on circular turned wood plinth."
+        },
+        {
+          "src": "assets/images/wood-sculpture-01/20261210_art_profolio_p16_img04.webp",
+          "width": 311,
+          "height": 371,
+          "caption": "Three-quarter profile showing sculptural aperture depth."
+        },
+        {
+          "src": "assets/images/wood-sculpture-01/20261210_art_profolio_p16_img02.webp",
+          "width": 278,
+          "height": 278,
+          "caption": "Through-hole light aperture detail."
+        }
+      ],
+      "hiddenInGrid": false
+    },
+    {
+      "slug": "ink-art",
+      "title": "Ink Art — Pai Bi (排筆)",
+      "subtitle": "Single-Stroke Vernacular Ink Explorations on Paper",
+      "year": "2024",
+      "category": "archive",
+      "tracks": [
+        "residencies"
+      ],
+      "contextBadge": "Studio Research · Hong Kong Pai Bi (排筆)",
+      "location": "Kwai Chung, Hong Kong",
+      "status": "completed",
+      "featured": false,
+      "materials": [
+        "Ink on Paper"
+      ],
+      "awards": [],
+      "youtubeUrl": null,
+      "coverImage": "assets/images/ink-art/20261210_art_profolio_p18_img01.webp",
+      "summary": "Immediate, intuitive single-stroke ink works painted with the broad traditional Hong Kong pai bi (排筆) brush—investigating breath, tension, and organic flow parallel to Paul Chung's wood and washi sculptures.",
+      "description": [
+        "Painted with the broad, traditional Hong Kong pai bi (排筆) brush, this series investigates the raw energy of a single continuous gesture—capturing breath, pressure, tension, and release directly on paper.",
+        "Rooted in Hong Kong's vernacular painting tools, the concentric ink circles mirror tree growth rings and the fluid interplay of control and spontaneity found throughout DOJO Studio's carved timber and washi works."
+      ],
+      "specs": {
+        "typology": "Works on Paper / Gestural Studio Study",
+        "tool": "Traditional Hong Kong broad pai bi (排筆) brush",
+        "medium": "Sumi ink on paper"
+      },
+      "woodMeta": {
+        "hasWood": false,
+        "species": null,
+        "origin": "Kwai Chung Studio, Hong Kong",
+        "joinery": null,
+        "sustainability": "Natural ink on paper paired with blackened sculptural gesture studies"
+      },
+      "notesForCalls": {
+        "curatorialFit": "Provides poetic visual anchor and conceptual bridge between 2D gesture and 3D wood/washi craft in artist dossiers.",
+        "touringAdaptability": "Flat works on paper; easily framed or paired with sculptural pieces.",
+        "mediaStatus": "5 WebP plates from sorted_images/ink-art/ (pai bi circular stroke + 4 blackened form studies)."
+      },
+      "relatedWorks": [
+        "wood-sculpture-01",
+        "breath-of-the-waterfall",
+        "liquid-soul",
+        "radiant-bond"
+      ],
+      "gallery": [
+        {
+          "src": "assets/images/ink-art/20261210_art_profolio_p18_img01.webp",
+          "width": 369,
+          "height": 463,
+          "caption": "Concentric single-stroke ink on paper painted with traditional Hong Kong pai bi (排筆)."
+        },
+        {
+          "src": "assets/images/ink-art/20261210_art_profolio_p18_img02.webp",
+          "width": 287,
+          "height": 360,
+          "caption": "Blackened form study I — curved split silhouette in dialogue with ink gesture."
+        },
+        {
+          "src": "assets/images/ink-art/20261210_art_profolio_p18_img03.webp",
+          "width": 287,
+          "height": 361,
+          "caption": "Blackened form study II — intersecting X-tension gesture."
+        },
+        {
+          "src": "assets/images/ink-art/20261210_art_profolio_p18_img04.webp",
+          "width": 285,
+          "height": 358,
+          "caption": "Blackened form study III — organic branching silhouette."
+        },
+        {
+          "src": "assets/images/ink-art/20261210_art_profolio_p18_img05.webp",
+          "width": 287,
+          "height": 360,
+          "caption": "Blackened form study IV — architectural bridge profile."
+        }
+      ],
+      "hiddenInGrid": false
+    }
+  ],
+  "uiPopups": [
+    {
+      "src": "assets/images/ui-popups/hd_20260917_145621.webp",
+      "width": 750,
+      "height": 1000,
+      "slug": "crafting-ecologies",
+      "title": "Crafting Ecologies"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p03_img03.webp",
+      "width": 448,
+      "height": 364,
+      "slug": "synchronisation",
+      "title": "Island Synchronisation"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p08_img03.webp",
+      "width": 337,
+      "height": 393,
+      "slug": "liquid-soul",
+      "title": "LIQUID SOUL"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p10_img02.webp",
+      "width": 613,
+      "height": 795,
+      "slug": "hz-lab",
+      "title": "Hz Lab"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p13_img03.webp",
+      "width": 367,
+      "height": 234,
+      "slug": "elder",
+      "title": "Elder"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p15_img01.webp",
+      "width": 422,
+      "height": 422,
+      "slug": "dancing-with-the-light",
+      "title": "Dancing with the Light"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p16_img04.webp",
+      "width": 311,
+      "height": 371,
+      "slug": "wood-sculpture-01",
+      "title": "WOOD SCULPTURE 01"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p17_img02.webp",
+      "width": 375,
+      "height": 250,
+      "slug": "whale",
+      "title": "WHALE"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_art_profolio_p18_img01.webp",
+      "width": 369,
+      "height": 463,
+      "slug": "ink-art",
+      "title": "Ink Art — Pai Bi (排筆)"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_product_profolio_p04_img02.webp",
+      "width": 341,
+      "height": 298,
+      "slug": "shek-lei-stool",
+      "title": "Shek Lei Reclaimed Stool Series"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_product_profolio_p06_img02.webp",
+      "width": 613,
+      "height": 346,
+      "slug": "wood-chip-terrazzo",
+      "title": "Wood-Chip Terrazzo Table & Outdoor Bench"
+    },
+    {
+      "src": "assets/images/ui-popups/20261210_product_profolio_p07_img03.webp",
+      "width": 615,
+      "height": 792,
+      "slug": "tumbler",
+      "title": "Tumbler"
+    }
+  ]
+}
