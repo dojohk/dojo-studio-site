@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/site.css?v=20261230b" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261230c" />
 </head>
 <body data-page="about" class="bg-white text-black">
   <div id="site-header"></div>
@@ -17,8 +17,13 @@
   <!-- Asymmetric Two-Column Curatorial Monograph Layout (aligned with naveedfarro.com/art-1 rhythm) -->
   <main class="max-w-[1360px] mx-auto px-6 sm:px-10 pt-10 sm:pt-14 pb-24 bg-white">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-      <!-- Left Column: Direct Contact + Concise Bio + Tight Double-Line Index (SPATIAL / + / OBJECTS) + Studio Address -->
+      <!-- Left Column: Portrait + Direct Contact + Concise Bio + Tight Double-Line Index (DESIGN / + / ART) -->
       <aside class="lg:col-span-4 lg:sticky lg:top-28 space-y-7 text-[15px] leading-[1.45] text-[#1a1a1a] max-w-[380px]">
+        <!-- Portrait (natural 228x360 aspect ratio, zero distortion) -->
+        <div class="w-[148px] sm:w-[164px] bg-[#f6f6f6]">
+          <img id="about-portrait" src="assets/images/about/paul-chung-portrait.webp" alt="Paul Chung — DOJO Studio" width="228" height="360" class="w-full h-auto object-contain block" />
+        </div>
+
         <!-- Direct Contact -->
         <div class="space-y-1">
           <a href="mailto:paul24654206@gmail.com" class="inline-flex items-center gap-2 text-[#1a1a1a] hover:opacity-55 transition-opacity">
@@ -46,18 +51,12 @@
           </p>
         </div>
 
-        <!-- Tight Double-Line Practice Index (Zero Extra Blank Lines) -->
-        <nav aria-label="Practice Index" class="pt-2 leading-[1.35] text-[15px] font-bold uppercase tracking-[0.04em]">
-          <a href="works.html?filter=spatial" class="block text-black hover:opacity-55 transition-opacity">SPATIAL</a>
-          <a href="works.html?filter=sculpture" aria-label="Timber and Sculpture" title="Timber &amp; Sculpture" class="block text-black/75 hover:text-black transition-colors">+</a>
-          <a href="works.html?filter=objects" class="block text-black hover:opacity-55 transition-opacity">OBJECTS</a>
+        <!-- Tight Double-Line Practice Index (DESIGN / + / ART, Zero Extra Blank Lines) -->
+        <nav aria-label="Practice Index" class="pt-1 leading-[1.35] text-[15px] font-bold uppercase tracking-[0.04em]">
+          <a href="works.html?filter=design" class="block text-black hover:opacity-55 transition-opacity">DESIGN</a>
+          <a href="works.html" aria-label="All Works" title="All Works" class="block text-black/75 hover:text-black transition-colors">+</a>
+          <a href="works.html?filter=art" class="block text-black hover:opacity-55 transition-opacity">ART</a>
         </nav>
-
-        <!-- Quiet Italic Studio Address Colophon -->
-        <address class="not-italic pt-6 text-[14px] leading-[1.45] italic text-[#333333]">
-          DOJO Studio<br />
-          Unit 17, 12/F, Block A, Wah Tat Industrial Centre, 8-10 Wah Sing Street, Kwai Chung, New Territories, Hong Kong
-        </address>
       </aside>
 
       <!-- Right Column: Grouped Curatorial Index (RESIDENCIES / AWARDS / EXHIBITIONS) -->
@@ -66,6 +65,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/app.js?v=20261230b"></script>
+  <script src="assets/js/app.js?v=20261230c"></script>
 </body>
 </html>

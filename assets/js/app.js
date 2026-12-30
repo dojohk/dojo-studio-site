@@ -277,13 +277,20 @@
     "ink-art": "Studio Research, Hong Kong",
   };
 
-  function getWorkDiscipline(work) {
-    if (work.category === "spatial") return "spatial";
-    if (work.category === "sculpture" || work.primarySection === "sculpture") return "sculpture";
-    return "objects";
+  const DESIGN_SLUGS = new Set([
+    "shek-lei-stool",
+    "wood-chip-terrazzo",
+    "tumbler",
+    "hz-lab",
+    "synchronisation",
+    "dancing-with-the-light",
+  ]);
+
+  function getWorkTrack(work) {
+    return DESIGN_SLUGS.has(work.slug) ? "design" : "art";
   }
 
-  /* ---------- WORK Page (Curatorial Grouped Index "→ Name @ Venue - Year" + Sticky Hover / Mobile Tap Preview) ---------- */
+  /* ---------- WORK Page (Curatorial Grouped Index "→ Name @ Venue - Year" under DESIGN / ART + Hover / Mobile Tap Preview) ---------- */
   async function initWorks(data) {
     const indexRoot = document.getElementById("works-curatorial-index");
     if (!indexRoot) return;
@@ -292,7 +299,6 @@
     const previewRoot = document.getElementById("works-preview-pane");
 
     const allVisible = data.works.filter((w) => !w.hiddenInGrid);
-    const bySlug = new Map(allVisible.map((w) => [w.slug, w]));
 
     const makeWorkEntry = (w) => ({
       id: `work-${w.slug}`,
@@ -308,86 +314,29 @@
           : w.contextBadge || w.location || "",
     });
 
-    const residenciesEntries = [
-      {
-        id: "res-spark",
-        slug: "crafting-ecologies",
-        title: "SPARK Architectural Residency",
-        venue: "Ifö Center & Malmö, Sweden",
-        year: "2026",
-      },
-      {
-        id: "res-shiroishi",
-        slug: "illuminated-spirit",
-        title: "AIR Shiroishi Zao Residency (ILLUMINATED SPIRIT)",
-        venue: "Togatta, Miyagi, Japan",
-        year: "2026",
-      },
-      {
-        id: "comm-sheklei",
-        slug: "wood-chip-terrazzo",
-        title: "Shek Lei Estate Public Furniture Commission",
-        venue: "Kwai Chung, Hong Kong",
-        year: "2025",
-      },
-      {
-        id: "comm-interisland",
-        slug: "synchronisation",
-        title: "Inter-Island Festival Land Art Commission",
-        venue: "Chi Ma Wan, Hong Kong",
-        year: "2023",
-      },
-    ]
-      .map((item) => {
-        const w = bySlug.get(item.slug);
-        if (!w) return null;
-        return {
-          ...item,
-          coverImage: w.coverImage,
-          materials: (w.materials || []).join(" · "),
-          note: w.contextBadge || w.location || "",
-        };
-      })
-      .filter(Boolean);
-
     const GROUPS = [
       {
-        key: "spatial",
-        heading: "SPATIAL & INSTALLATIONS",
+        key: "design",
+        heading: "DESIGN",
         items: allVisible
-          .filter((w) => getWorkDiscipline(w) === "spatial")
+          .filter((w) => getWorkTrack(w) === "design")
           .sort((a, b) => Number(b.year) - Number(a.year))
           .map(makeWorkEntry),
       },
       {
-        key: "sculpture",
-        heading: "TIMBER & SCULPTURE",
+        key: "art",
+        heading: "ART",
         items: allVisible
-          .filter((w) => getWorkDiscipline(w) === "sculpture")
+          .filter((w) => getWorkTrack(w) === "art")
           .sort((a, b) => Number(b.year) - Number(a.year))
           .map(makeWorkEntry),
-      },
-      {
-        key: "objects",
-        heading: "FURNITURE & OBJECTS",
-        items: allVisible
-          .filter((w) => getWorkDiscipline(w) === "objects")
-          .sort((a, b) => Number(b.year) - Number(a.year))
-          .map(makeWorkEntry),
-      },
-      {
-        key: "residencies",
-        heading: "RESIDENCIES / COMMISSIONS",
-        items: residenciesEntries,
       },
     ];
 
     const FILTERS = [
       { key: "all", label: "ALL" },
-      { key: "spatial", label: "SPATIAL" },
-      { key: "sculpture", label: "SCULPTURE" },
-      { key: "objects", label: "OBJECTS" },
-      { key: "residencies", label: "RESIDENCIES / COMMISSIONS" },
+      { key: "design", label: "DESIGN" },
+      { key: "art", label: "ART" },
     ];
 
     const params = new URLSearchParams(window.location.search);
@@ -517,8 +466,13 @@
     renderIndex();
   }
 
-  /* ---------- ABOUT Page (Naveed Farro Rhythm: Bio + Double-Line Index Left, Grouped "→" Curatorial CV Right) ---------- */
+  /* ---------- ABOUT Page (Naveed Farro Rhythm: Photo + Bio + DESIGN/+/ART Left, Grouped "→" Curatorial CV Right) ---------- */
   async function initAbout(data) {
+    const portraitEl = document.getElementById("about-portrait");
+    if (portraitEl && data.studio.portrait) {
+      portraitEl.src = data.studio.portrait;
+    }
+
     const cvRoot = document.getElementById("about-curatorial-cv");
     if (!cvRoot) return;
 
