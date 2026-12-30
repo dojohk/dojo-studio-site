@@ -9,17 +9,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261230" />
 </head>
 <body data-page="works" class="bg-white text-black">
   <div id="site-header"></div>
 
-  <!-- Pure Seamless 4-Column Edge-to-Edge Square Wall (Zero Filters, Zero Counters, Zero Gap) -->
+  <!-- Curatorial 4-Column Gallery Wall (Generous White Framing, Unobstructed Photos, Hover/Focus Title Reveal) -->
   <main class="bg-white">
-    <section id="works-grid" aria-label="Selected Works" class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-0"></section>
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-8 pt-6 pb-20 sm:pt-8 sm:pb-24">
+      <div class="flex items-center justify-between gap-4 pb-5 sm:pb-7">
+        <nav id="works-filter-bar" aria-label="Work Categories" class="flex flex-wrap items-center gap-x-3 gap-y-1.5"></nav>
+      </div>
+      <section id="works-grid" aria-label="Selected Works" class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"></section>
+    </div>
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/app.js?v=20261227"></script>
+  <script src="assets/js/app.js?v=20261230"></script>
 </body>
 </html>

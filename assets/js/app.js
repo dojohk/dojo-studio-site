@@ -16,18 +16,6 @@
     "in-production": { label: "IN PRODUCTION", cls: "status-in-production" },
   };
 
-  // Bright / white-background cover photos that get a slightly deeper dark scrim
-  const BRIGHT_COVER_SLUGS = new Set([
-    "tumbler",
-    "shek-lei-stool",
-    "illuminated-spirit",
-    "breath-of-the-waterfall",
-    "liquid-soul",
-    "radiant-bond",
-    "ink-art",
-    "wood-chip-terrazzo",
-  ]);
-
   function esc(str) {
     if (str == null) return "";
     return String(str)
@@ -59,14 +47,14 @@
     }
   }
 
-  /* ---------- Ultra-Minimal Centered Pure-White Header (dojo-ink.png + HOME / WORK / ABOUT + IG Icon) ---------- */
+  /* ---------- Single-Row Horizontal Pure-White Header (matching index.html proportions) ---------- */
   function renderHeader(activeKey) {
     const slot = document.getElementById("site-header");
     if (!slot) return;
 
     const linksHtml = NAV_LINKS.map((item) => {
       const isActive = item.key === activeKey;
-      return `<a href="${item.href}" class="text-xs sm:text-[13px] font-black uppercase tracking-[0.16em] transition-colors ${
+      return `<a href="${item.href}" class="text-xs sm:text-[13px] font-black uppercase tracking-[0.16em] whitespace-nowrap transition-colors ${
         isActive
           ? "text-black underline underline-offset-[6px] decoration-2"
           : "text-black/55 hover:text-black"
@@ -82,26 +70,23 @@
     `;
 
     slot.innerHTML = `
-      <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-[#e5e5e5]">
-        <div class="max-w-[1440px] mx-auto px-4 sm:px-8 pt-3.5 pb-3 sm:pt-4 sm:pb-3.5">
-          <div class="grid grid-cols-3 items-center">
-            <div></div>
-            <div class="flex justify-center">
-              <a href="index.html" aria-label="DOJO Studio Home" class="inline-flex items-center hover:opacity-75 transition-opacity">
-                <img src="assets/images/dojo-ink.png" alt="DOJO" class="h-8 sm:h-9 w-auto object-contain block" />
-              </a>
-            </div>
-            <div class="flex justify-end items-center">
-              <a href="https://www.instagram.com/dojo_hk_studio/" target="_blank" rel="noopener noreferrer"
-                aria-label="Instagram @dojo_hk_studio" title="@dojo_hk_studio"
-                class="inline-flex items-center justify-center w-9 h-9 text-black hover:opacity-55 transition-opacity">
-                ${igSvg}
-              </a>
-            </div>
+      <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-[#efefef]">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-8 h-16 sm:h-[72px] grid grid-cols-[auto_1fr_auto] items-center gap-3">
+          <div class="flex items-center">
+            <a href="index.html" aria-label="DOJO Studio Home" class="inline-flex items-center hover:opacity-70 transition-opacity">
+              <img src="assets/images/dojo-ink.png" alt="DOJO" class="h-5 sm:h-7 w-auto object-contain block" />
+            </a>
           </div>
-          <nav aria-label="Primary" class="flex items-center justify-center gap-8 sm:gap-10 pt-2.5">
+          <nav aria-label="Primary" class="flex items-center justify-center gap-5 sm:gap-10">
             ${linksHtml}
           </nav>
+          <div class="flex justify-end items-center">
+            <a href="https://www.instagram.com/dojo_hk_studio/" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram @dojo_hk_studio" title="@dojo_hk_studio"
+              class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 text-black hover:opacity-55 transition-opacity">
+              ${igSvg}
+            </a>
+          </div>
         </div>
       </header>
     `;
@@ -276,63 +261,96 @@
     });
   }
 
-  /* ---------- Pure Joris Laarman Seamless Square Tile (Photo + Centered Ultra-Bold White Title ONLY) ---------- */
+  /* ---------- Discipline Bucket Helper (SPATIAL / SCULPTURE / OBJECTS) ---------- */
+  function getWorkDiscipline(work) {
+    if (work.category === "spatial") return "spatial";
+    if (work.category === "sculpture" || work.primarySection === "sculpture") return "sculpture";
+    return "objects";
+  }
+
+  /* ---------- Editorial Curatorial Square Tile (Clean Photo at Rest; Hover/Focus Reveals Title) ---------- */
   function renderPureTile(work) {
-    const brightClass = BRIGHT_COVER_SLUGS.has(work.slug) ? "is-bright-photo" : "";
     return `
-      <a href="work.html?slug=${encodeURIComponent(work.slug)}" class="grid-tile group ${brightClass}" aria-label="${esc(work.title)}">
-        <img src="${esc(work.coverImage)}" alt="${esc(work.title)}" loading="lazy" class="grid-tile-img" />
-        <div class="grid-tile-scrim" aria-hidden="true"></div>
-        <div class="absolute inset-0 flex items-center justify-center p-5 sm:p-6 text-center z-10">
-          <h2 class="grid-tile-title text-base sm:text-base lg:text-[17px] xl:text-lg leading-snug max-w-[90%]">
-            ${esc(work.title)}
-          </h2>
-        </div>
-      </a>
+      <div class="work-tile-card">
+        <a href="work.html?slug=${encodeURIComponent(work.slug)}" class="work-tile group" aria-label="${esc(work.title)} (${esc(work.year)})">
+          <img src="${esc(work.coverImage)}" alt="${esc(work.title)}" loading="lazy" class="work-tile-img" />
+          <div class="work-tile-veil" aria-hidden="true">
+            <div class="flex items-baseline justify-between gap-3">
+              <h2 class="text-[12px] sm:text-[13px] font-black uppercase tracking-[0.11em] text-white leading-snug">
+                ${esc(work.title)}
+              </h2>
+              <span class="text-[11px] font-bold tracking-[0.08em] text-white/80 shrink-0">${esc(work.year)}</span>
+            </div>
+          </div>
+        </a>
+        <a href="work.html?slug=${encodeURIComponent(work.slug)}" class="work-tile-mobile-caption">
+          <span class="text-[11px] font-black uppercase tracking-[0.09em] text-black leading-snug">${esc(work.title)}</span>
+          <span class="text-[11px] font-bold text-[#666666] shrink-0">${esc(work.year)}</span>
+        </a>
+      </div>
     `;
   }
 
-  /* ---------- WORK Page (Zero Filters, Pure Seamless 4-Col Wall; omits hiddenInGrid sub-works) ---------- */
+  /* ---------- WORK Page (Curatorial 4-Col Gallery Wall + Quiet URL-Linked Discipline Switcher; omits hiddenInGrid sub-works) ---------- */
   async function initWorks(data) {
     const grid = document.getElementById("works-grid");
     if (!grid) return;
-    const gridWorks = data.works.filter((w) => !w.hiddenInGrid);
-    grid.innerHTML = gridWorks.map(renderPureTile).join("");
+
+    const allVisible = data.works.filter((w) => !w.hiddenInGrid);
+    const filterBar = document.getElementById("works-filter-bar");
+
+    const FILTERS = [
+      { key: "all", label: "ALL" },
+      { key: "spatial", label: "SPATIAL" },
+      { key: "sculpture", label: "SCULPTURE" },
+      { key: "objects", label: "OBJECTS" },
+    ];
+
+    const params = new URLSearchParams(window.location.search);
+    const rawFilter = (params.get("filter") || "all").toLowerCase();
+    let activeFilter = FILTERS.some((f) => f.key === rawFilter) ? rawFilter : "all";
+
+    function renderGrid() {
+      const subset =
+        activeFilter === "all"
+          ? allVisible
+          : allVisible.filter((w) => getWorkDiscipline(w) === activeFilter);
+
+      grid.innerHTML = subset.map(renderPureTile).join("");
+
+      if (filterBar) {
+        filterBar.innerHTML = FILTERS.map((f, i) => {
+          const isActive = f.key === activeFilter;
+          const href = f.key === "all" ? "works.html" : `works.html?filter=${f.key}`;
+          const sep = i > 0 ? `<span class="text-[#cccccc] select-none" aria-hidden="true">/</span>` : "";
+          return `${sep}<a href="${href}" data-filter="${f.key}" class="text-[11px] font-black uppercase tracking-[0.14em] transition-colors ${
+            isActive
+              ? "text-black underline underline-offset-[5px] decoration-2"
+              : "text-[#777777] hover:text-black"
+          }">${f.label}</a>`;
+        }).join("");
+
+        filterBar.querySelectorAll("a[data-filter]").forEach((link) => {
+          link.addEventListener("click", (e) => {
+            e.preventDefault();
+            const next = link.getAttribute("data-filter") || "all";
+            activeFilter = next;
+            const nextUrl = next === "all" ? "works.html" : `works.html?filter=${next}`;
+            window.history.replaceState(null, "", nextUrl);
+            renderGrid();
+          });
+        });
+      }
+    }
+
+    renderGrid();
   }
 
-  /* ---------- ABOUT Page (Merged Bio + Archive/CV/Awards + Commissions + Kwai Chung Contact) ---------- */
+  /* ---------- ABOUT Page (Quiet Editorial Two-Column Bio + Compact Discipline Index + Kwai Chung Contact + Archive) ---------- */
   async function initAbout(data) {
     const portraitEl = document.getElementById("about-portrait");
     if (portraitEl && data.studio.portrait) {
       portraitEl.src = data.studio.portrait;
-    }
-
-    const eduEl = document.getElementById("cv-education");
-    if (eduEl) {
-      eduEl.innerHTML = data.studio.education
-        .map(
-          (e) => `
-          <li class="pb-3 border-b border-[#e5e5e5]">
-            <div class="text-sm font-bold text-black">${esc(e.degree)}</div>
-            <div class="text-xs font-medium text-[#555555] mt-0.5">${esc(e.institution)}${e.note ? ` · ${esc(e.note)}` : ""}</div>
-          </li>
-        `
-        )
-        .join("");
-    }
-
-    const expEl = document.getElementById("cv-experience");
-    if (expEl) {
-      expEl.innerHTML = data.studio.experience
-        .map(
-          (e) => `
-          <li class="flex items-baseline justify-between gap-4 pb-2.5 border-b border-[#e5e5e5] text-sm">
-            <span><strong class="font-extrabold text-black">${esc(e.studio)}</strong> · <span class="text-[#555555]">${esc(e.role)}</span></span>
-            <span class="text-xs font-bold text-black shrink-0">${esc(e.period)}</span>
-          </li>
-        `
-        )
-        .join("");
     }
 
     const timelineEl = document.getElementById("cv-timeline");
@@ -340,16 +358,16 @@
       timelineEl.innerHTML = data.studio.exhibitionsAndAwards
         .map(
           (ev) => `
-          <div class="grid grid-cols-12 gap-3 py-3.5 border-b border-[#e5e5e5] items-baseline">
+          <div class="grid grid-cols-12 gap-3 py-3 border-b border-[#efefef] items-baseline">
             <div class="col-span-3 sm:col-span-2 text-xs font-black tracking-[0.06em] text-black">${esc(ev.year)}</div>
-            <div class="col-span-9 sm:col-span-7 text-sm font-semibold text-black">
+            <div class="col-span-9 sm:col-span-7 text-[13px] sm:text-sm font-semibold text-black leading-snug">
               ${
                 ev.workSlug
-                  ? `<a href="work.html?slug=${encodeURIComponent(ev.workSlug)}" class="underline underline-offset-4 decoration-[#cccccc] hover:decoration-black">${esc(ev.title)}</a>`
+                  ? `<a href="work.html?slug=${encodeURIComponent(ev.workSlug)}" class="hover:underline underline-offset-4">${esc(ev.title)}</a>`
                   : esc(ev.title)
               }
             </div>
-            <div class="col-span-9 col-start-4 sm:col-span-3 sm:col-start-auto sm:text-right text-xs font-bold uppercase tracking-[0.06em] text-[#666666]">${esc(ev.location)}</div>
+            <div class="col-span-9 col-start-4 sm:col-span-3 sm:col-start-auto sm:text-right text-[11px] font-bold uppercase tracking-[0.08em] text-[#666666]">${esc(ev.location)}</div>
           </div>
         `
         )
@@ -363,39 +381,20 @@
         .map((w) => {
           const st = STATUS_META[w.status] || { label: w.status, cls: "status-completed" };
           return `
-            <tr class="border-b border-[#e5e5e5] hover:bg-[#fafafa] transition-colors">
-              <td class="py-3.5 pr-4 text-xs font-black text-black whitespace-nowrap">${esc(w.year)}</td>
-              <td class="py-3.5 pr-4">
-                <a href="work.html?slug=${encodeURIComponent(w.slug)}" class="text-sm font-black uppercase tracking-[0.06em] text-black hover:underline underline-offset-4">${esc(w.title)}</a>
-                ${w.contextBadge ? `<div class="text-xs font-semibold text-[#555555] mt-0.5">${esc(w.contextBadge)}</div>` : ""}
+            <tr class="border-b border-[#efefef] hover:bg-[#fafafa] transition-colors">
+              <td class="py-3 pr-4 text-xs font-black text-black whitespace-nowrap">${esc(w.year)}</td>
+              <td class="py-3 pr-4">
+                <a href="work.html?slug=${encodeURIComponent(w.slug)}" class="text-[13px] font-black uppercase tracking-[0.06em] text-black hover:underline underline-offset-4">${esc(w.title)}</a>
+                ${w.contextBadge ? `<div class="text-xs font-medium text-[#666666] mt-0.5">${esc(w.contextBadge)}</div>` : ""}
               </td>
-              <td class="py-3.5 pr-4 text-xs font-medium text-[#555555] hidden md:table-cell">${esc((w.materials || []).join(" · "))}</td>
-              <td class="py-3.5 text-right whitespace-nowrap">
+              <td class="py-3 pr-4 text-xs font-medium text-[#555555] hidden md:table-cell">${esc((w.materials || []).join(" · "))}</td>
+              <td class="py-3 text-right whitespace-nowrap">
                 <span class="text-[10px] font-extrabold px-2 py-0.5 uppercase tracking-[0.06em] ${st.cls}">${esc(st.label)}</span>
               </td>
             </tr>
           `;
         })
         .join("");
-    }
-
-    const form = document.getElementById("inquiry-form");
-    if (form) {
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const type = document.getElementById("inq-type")?.value || "Commission";
-        const name = document.getElementById("inq-name")?.value || "";
-        const org = document.getElementById("inq-org")?.value || "";
-        const msg = document.getElementById("inq-msg")?.value || "";
-        const subject = `[DOJO Studio · ${type}] Inquiry from ${name || "Prospective Collaborator"}`;
-        const body = `Name: ${name}\nOrganization / Project: ${org}\nInquiry Type: ${type}\n\nDetails:\n${msg}`;
-        window.location.href = `mailto:${data.studio.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        const feedback = document.getElementById("inquiry-feedback");
-        if (feedback) {
-          feedback.textContent = `Opening email client to ${data.studio.contact.email}. You can also call +852 61147916.`;
-          feedback.classList.remove("hidden");
-        }
-      });
     }
   }
 
@@ -541,17 +540,18 @@
               <h2 class="text-sm sm:text-base font-black uppercase tracking-[0.14em] text-black">WORKS IN THIS SERIES (${childWorkObjs.length})</h2>
               <span class="text-[11px] font-bold uppercase tracking-[0.08em] text-[#666666]">SELECT ANY SCULPTURE FOR FULL DOCUMENTATION</span>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-0 border border-[#e5e5e5]">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6">
               ${childWorkObjs
                 .map(
                   (cw, ci) => `
-                  <a href="work.html?slug=${encodeURIComponent(cw.slug)}" class="grid-tile group is-bright-photo ${ci < childWorkObjs.length - 1 ? "border-b sm:border-b-0 sm:border-r border-[#e5e5e5]" : ""}" aria-label="${esc(cw.title)}">
-                    <img src="${esc(cw.coverImage)}" alt="${esc(cw.title)}" loading="lazy" class="grid-tile-img" />
-                    <div class="grid-tile-scrim" aria-hidden="true"></div>
-                    <div class="absolute inset-0 flex flex-col items-center justify-center p-5 text-center z-10 space-y-1.5">
-                      <div class="text-[10px] font-extrabold uppercase tracking-[0.14em] text-white/85">0${ci + 1} · ${esc(cw.contextBadge || cw.year)}</div>
-                      <h3 class="grid-tile-title text-base sm:text-lg leading-snug">${esc(cw.title)}</h3>
-                      ${cw.specs && cw.specs.dimensions ? `<div class="text-[10px] font-bold text-white/85 pt-0.5">${esc(cw.specs.dimensions)}</div>` : ""}
+                  <a href="work.html?slug=${encodeURIComponent(cw.slug)}" class="group block space-y-3" aria-label="${esc(cw.title)}">
+                    <div class="work-tile">
+                      <img src="${esc(cw.coverImage)}" alt="${esc(cw.title)}" loading="lazy" class="work-tile-img" />
+                    </div>
+                    <div class="space-y-1">
+                      <div class="text-[10px] font-bold uppercase tracking-[0.14em] text-[#666666]">0${ci + 1} · ${esc(cw.contextBadge || cw.year)}</div>
+                      <h3 class="text-sm font-black uppercase tracking-[0.08em] text-black group-hover:underline underline-offset-4 leading-snug">${esc(cw.title)}</h3>
+                      ${cw.specs && cw.specs.dimensions ? `<div class="text-[11px] font-medium text-[#666666]">${esc(cw.specs.dimensions)}</div>` : ""}
                     </div>
                   </a>
                 `
