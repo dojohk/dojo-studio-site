@@ -94,12 +94,69 @@ body {
   opacity: 1;
 }
 
-/* Editorial Curatorial 4-Column Works Tile (Unobstructed Artwork at Rest; Hover/Focus Reveals Title) */
-.work-tile-card {
-  display: flex;
-  flex-direction: column;
+/* Curatorial Grouped Index (Naveed Farro Editorial Rhythm + Clean Hover/Tap Preview) */
+.curatorial-section-heading {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #000000;
+  margin: 0 0 14px 0;
 }
 
+.curatorial-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 3px 0;
+}
+
+.curatorial-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.86);
+  text-decoration: none;
+  min-width: 0;
+  transition: opacity 160ms ease, color 160ms ease;
+}
+
+.curatorial-link:hover,
+.curatorial-link:focus-visible,
+.curatorial-row.is-active .curatorial-link {
+  color: #000000;
+  font-weight: 600;
+}
+
+.curatorial-arrow {
+  flex-shrink: 0;
+  display: inline-block;
+  transition: transform 180ms ease;
+}
+
+.curatorial-link:hover .curatorial-arrow,
+.curatorial-row.is-active .curatorial-arrow {
+  transform: translateX(3px);
+}
+
+.curatorial-preview-frame {
+  background-color: #f7f7f7;
+  overflow: hidden;
+}
+
+.curatorial-preview-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: opacity 220ms ease;
+}
+
+/* Clean Unobstructed Square Tile (used for Series Child Cards on work.html) */
 .work-tile {
   position: relative;
   display: block;
@@ -129,47 +186,6 @@ body {
 .work-tile:hover .work-tile-img,
 .work-tile:focus-visible .work-tile-img {
   transform: scale(1.03);
-}
-
-.work-tile-veil {
-  position: absolute;
-  inset-inline: 0;
-  bottom: 0;
-  padding: 2.75rem 1.1rem 0.95rem;
-  background: linear-gradient(
-    to top,
-    rgba(0, 0, 0, 0.72) 0%,
-    rgba(0, 0, 0, 0.24) 55%,
-    transparent 100%
-  );
-  opacity: 0;
-  transform: translateY(4px);
-  transition: opacity 260ms ease, transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
-  pointer-events: none;
-}
-
-.work-tile:hover .work-tile-veil,
-.work-tile:focus-visible .work-tile-veil {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.work-tile-mobile-caption {
-  display: none;
-}
-
-@media (hover: none) {
-  .work-tile-veil {
-    display: none;
-  }
-
-  .work-tile-mobile-caption {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 0.75rem;
-    padding-top: 0.55rem;
-  }
 }
 
 /* Work Detail Top Full-Bleed Gallery Carousel (White Archival Stage) */

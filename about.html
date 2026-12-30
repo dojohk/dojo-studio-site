@@ -7,112 +7,65 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000000'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-weight='900' font-size='16' fill='%23ffffff' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/site.css?v=20261230" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261230b" />
 </head>
 <body data-page="about" class="bg-white text-black">
   <div id="site-header"></div>
 
-  <main class="max-w-5xl mx-auto px-5 sm:px-8 pt-12 sm:pt-16 pb-24 space-y-16 sm:space-y-20 bg-white">
-    <!-- Quiet Two-Column Editorial Spread: Concise Bio (Left) + Discipline Index & Contact (Right) -->
-    <section class="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 items-start">
-      <!-- Left Column: Concise Bio Weaving Key Architectural & Craft Milestones -->
-      <div class="md:col-span-7 space-y-6 max-w-[58ch]">
-        <div class="space-y-2">
-          <div class="text-[11px] font-black uppercase tracking-[0.16em] text-[#666666]">DOJO STUDIO · HONG KONG</div>
-          <h1 class="text-2xl sm:text-3xl font-black uppercase tracking-[0.04em] leading-[1.12] text-black">
-            PAUL CHUNG
-          </h1>
-        </div>
-
-        <div class="space-y-4 text-[14px] sm:text-[15px] leading-[1.82] text-[#1a1a1a]">
-          <p>
-            Paul Chung is a Hong Kong spatial artist and multidisciplinary designer whose practice bridges architectural installation, woodcraft, and reclaimed material research. Trained in architecture with a Master of Architecture (RIBA Part II, Distinction) from the University of Westminster—where his thesis received a RIBA President’s Medals nomination—and a BAppSc in Architectural Science from Curtin University, he spent a decade practicing across architectural and product studios including HIR Studio, AONA Studio, Studio Off, and Eravolution before establishing DOJO Studio in Kwai Chung.
-          </p>
-          <p>
-            Working between traditional wood joinery, digital fabrication, kinetic structures, and organic earth and ceramic casting, DOJO Studio translates raw, salvaged, and site-gathered materials into spatial installations, sculptural lighting, and collectible furniture. Across commissions and international residencies in Sweden, Japan, and Hong Kong, the studio investigates cycles of growth, weathering, and material renewal.
-          </p>
-        </div>
-
-        <div class="pt-2 text-xs font-semibold text-[#666666] tracking-[0.02em]">
-          Available for spatial commissions, site-specific installations, bespoke furniture &amp; lighting editions, and international residencies.
-        </div>
-      </div>
-
-      <!-- Right Column: Portrait, Compact Practice Index (Zero Blank Lines), Studio Contact -->
-      <aside class="md:col-span-5 space-y-9 md:pt-1">
-        <div class="w-[152px] sm:w-[168px] bg-[#f5f5f5]">
-          <img id="about-portrait" src="assets/images/about/paul-chung-portrait.webp" alt="Paul Chung" class="w-full h-auto object-contain block" />
-        </div>
-
-        <!-- Compact Practice Index linking directly to works.html filters -->
-        <div class="space-y-2 border-t border-[#e5e5e5] pt-5">
-          <div class="text-[11px] font-black uppercase tracking-[0.16em] text-[#666666]">INDEX</div>
-          <nav aria-label="Practice Categories" class="flex flex-col text-sm font-black uppercase tracking-[0.12em] leading-[1.35]">
-            <a href="works.html?filter=spatial" class="py-1 flex items-center justify-between text-black hover:opacity-55 transition-opacity">
-              <span>SPATIAL</span>
-              <span class="text-[11px] font-bold text-[#666666]">↗</span>
-            </a>
-            <a href="works.html?filter=sculpture" class="py-1 flex items-center justify-between text-black hover:opacity-55 transition-opacity">
-              <span>+ SCULPTURE</span>
-              <span class="text-[11px] font-bold text-[#666666]">↗</span>
-            </a>
-            <a href="works.html?filter=objects" class="py-1 flex items-center justify-between text-black hover:opacity-55 transition-opacity">
-              <span>OBJECTS</span>
-              <span class="text-[11px] font-bold text-[#666666]">↗</span>
-            </a>
-          </nav>
-        </div>
-
-        <!-- Kwai Chung Studio & Direct Contact -->
-        <div id="commissions" class="space-y-4 border-t border-[#e5e5e5] pt-5 text-[13px]">
-          <div class="text-[11px] font-black uppercase tracking-[0.16em] text-[#666666]">CONTACT &amp; STUDIO</div>
-          <div class="space-y-1">
-            <a href="mailto:paul24654206@gmail.com" class="block font-bold text-black underline underline-offset-4 hover:opacity-60 transition-opacity">paul24654206@gmail.com</a>
-            <a href="tel:+85261147916" class="block font-semibold text-black hover:underline underline-offset-4">+852 61147916</a>
-            <a href="https://www.instagram.com/dojo_hk_studio/" target="_blank" rel="noopener noreferrer" class="inline-block font-bold uppercase tracking-[0.06em] text-black hover:underline underline-offset-4 pt-0.5">@dojo_hk_studio ↗</a>
+  <!-- Asymmetric Two-Column Curatorial Monograph Layout (aligned with naveedfarro.com/art-1 rhythm) -->
+  <main class="max-w-[1360px] mx-auto px-6 sm:px-10 pt-10 sm:pt-14 pb-24 bg-white">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      <!-- Left Column: Direct Contact + Concise Bio + Tight Double-Line Index (SPATIAL / + / OBJECTS) + Studio Address -->
+      <aside class="lg:col-span-4 lg:sticky lg:top-28 space-y-7 text-[15px] leading-[1.45] text-[#1a1a1a] max-w-[380px]">
+        <!-- Direct Contact -->
+        <div class="space-y-1">
+          <a href="mailto:paul24654206@gmail.com" class="inline-flex items-center gap-2 text-[#1a1a1a] hover:opacity-55 transition-opacity">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect>
+              <path d="M3 6l9 7 9-7"></path>
+            </svg>
+            <span>paul24654206@gmail.com</span>
+          </a>
+          <div>
+            <a href="tel:+85261147916" class="text-[#1a1a1a] hover:opacity-55 transition-opacity">+852 61147916</a>
           </div>
-          <address class="not-italic text-xs leading-[1.7] text-[#444444] pt-1">
-            Unit 17, 12/F, Block A, Wah Tat Industrial Centre,<br />
-            8-10 Wah Sing Street, Kwai Chung, New Territories, Hong Kong
-          </address>
+          <div>
+            <a href="https://www.instagram.com/dojo_hk_studio/" target="_blank" rel="noopener noreferrer" class="text-[#1a1a1a] hover:opacity-55 transition-opacity">@dojo_hk_studio</a>
+          </div>
         </div>
+
+        <!-- Concise Narrative Bio (No Separate Education / Work Sections) -->
+        <div class="space-y-4">
+          <p>
+            Paul Chung is a Hong Kong spatial artist and multidisciplinary designer whose practice bridges architectural installation, woodcraft, and reclaimed material research. Trained in architecture with an MArch (RIBA Part II, Distinction) from the University of Westminster—receiving a RIBA President’s Medals nomination—and a BAppSc in Architectural Science from Curtin University, he practiced across HIR Studio, AONA Studio, Studio Off, and Eravolution before founding DOJO Studio in Kwai Chung.
+          </p>
+          <p>
+            Working between traditional wood joinery, kinetic structures, 3D-printed recycled PET, and organic earth and ceramic casting, DOJO Studio translates raw and site-gathered materials into spatial installations, luminous sculptures, and furniture across Hong Kong, Sweden, and Japan.
+          </p>
+        </div>
+
+        <!-- Tight Double-Line Practice Index (Zero Extra Blank Lines) -->
+        <nav aria-label="Practice Index" class="pt-2 leading-[1.35] text-[15px] font-bold uppercase tracking-[0.04em]">
+          <a href="works.html?filter=spatial" class="block text-black hover:opacity-55 transition-opacity">SPATIAL</a>
+          <a href="works.html?filter=sculpture" aria-label="Timber and Sculpture" title="Timber &amp; Sculpture" class="block text-black/75 hover:text-black transition-colors">+</a>
+          <a href="works.html?filter=objects" class="block text-black hover:opacity-55 transition-opacity">OBJECTS</a>
+        </nav>
+
+        <!-- Quiet Italic Studio Address Colophon -->
+        <address class="not-italic pt-6 text-[14px] leading-[1.45] italic text-[#333333]">
+          DOJO Studio<br />
+          Unit 17, 12/F, Block A, Wah Tat Industrial Centre, 8-10 Wah Sing Street, Kwai Chung, New Territories, Hong Kong
+        </address>
       </aside>
-    </section>
 
-    <!-- Exhibitions, Residencies & Awards (2016–2026) -->
-    <section class="pt-10 border-t border-[#e5e5e5] space-y-5">
-      <div class="flex items-baseline justify-between gap-4">
-        <h2 class="text-xs font-black uppercase tracking-[0.16em] text-black">EXHIBITIONS, RESIDENCIES &amp; AWARDS</h2>
-        <span class="text-[11px] font-bold tracking-[0.08em] text-[#666666]">2016–2026</span>
-      </div>
-      <div id="cv-timeline" class="border-t border-[#e5e5e5]"></div>
-    </section>
-
-    <!-- Compact Complete Works Index -->
-    <section class="pt-10 border-t border-[#e5e5e5] space-y-5">
-      <div class="flex items-baseline justify-between gap-4">
-        <h2 class="text-xs font-black uppercase tracking-[0.16em] text-black">SELECTED WORKS INDEX</h2>
-        <a href="works.html" class="text-[11px] font-black uppercase tracking-[0.12em] text-[#666666] hover:text-black transition-colors">VIEW ALL ↗</a>
-      </div>
-      <div class="overflow-x-auto">
-        <table class="w-full text-left border-collapse">
-          <thead>
-            <tr class="border-b border-black text-[11px] font-black uppercase tracking-[0.1em] text-black">
-              <th class="py-2.5 pr-4">YEAR</th>
-              <th class="py-2.5 pr-4">WORK</th>
-              <th class="py-2.5 pr-4 hidden md:table-cell">MATERIALS</th>
-              <th class="py-2.5 text-right">STATUS</th>
-            </tr>
-          </thead>
-          <tbody id="chronological-index"></tbody>
-        </table>
-      </div>
-    </section>
+      <!-- Right Column: Grouped Curatorial Index (RESIDENCIES / AWARDS / EXHIBITIONS) -->
+      <div id="about-curatorial-cv" class="lg:col-span-8 lg:pl-8 space-y-10"></div>
+    </div>
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/app.js?v=20261230"></script>
+  <script src="assets/js/app.js?v=20261230b"></script>
 </body>
 </html>

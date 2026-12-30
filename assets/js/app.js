@@ -261,69 +261,216 @@
     });
   }
 
-  /* ---------- Discipline Bucket Helper (SPATIAL / SCULPTURE / OBJECTS) ---------- */
+  /* ---------- Curatorial Index Metadata Helpers ---------- */
+  const CURATORIAL_VENUE_MAP = {
+    "crafting-ecologies": "Ifö Center / SPARK Sweden",
+    "illuminated-spirit": "AIR Shiroishi Zao, Japan",
+    synchronisation: "Inter-Island Festival, Chi Ma Wan",
+    "hz-lab": "PMQ deTour, Hong Kong",
+    elder: "PMQ deTour, Hong Kong",
+    "dancing-with-the-light": "PMQ deTour, Hong Kong",
+    "shek-lei-stool": "Shek Lei Estate, Hong Kong",
+    "wood-chip-terrazzo": "Shek Lei Estate, Hong Kong",
+    tumbler: "Plastic Wood Studio (100% rPET)",
+    whale: "Sculpture Camp HK, Hong Kong",
+    "wood-sculpture-01": "DOJO Studio, Hong Kong",
+    "ink-art": "Studio Research, Hong Kong",
+  };
+
   function getWorkDiscipline(work) {
     if (work.category === "spatial") return "spatial";
     if (work.category === "sculpture" || work.primarySection === "sculpture") return "sculpture";
     return "objects";
   }
 
-  /* ---------- Editorial Curatorial Square Tile (Clean Photo at Rest; Hover/Focus Reveals Title) ---------- */
-  function renderPureTile(work) {
-    return `
-      <div class="work-tile-card">
-        <a href="work.html?slug=${encodeURIComponent(work.slug)}" class="work-tile group" aria-label="${esc(work.title)} (${esc(work.year)})">
-          <img src="${esc(work.coverImage)}" alt="${esc(work.title)}" loading="lazy" class="work-tile-img" />
-          <div class="work-tile-veil" aria-hidden="true">
-            <div class="flex items-baseline justify-between gap-3">
-              <h2 class="text-[12px] sm:text-[13px] font-black uppercase tracking-[0.11em] text-white leading-snug">
-                ${esc(work.title)}
-              </h2>
-              <span class="text-[11px] font-bold tracking-[0.08em] text-white/80 shrink-0">${esc(work.year)}</span>
-            </div>
-          </div>
-        </a>
-        <a href="work.html?slug=${encodeURIComponent(work.slug)}" class="work-tile-mobile-caption">
-          <span class="text-[11px] font-black uppercase tracking-[0.09em] text-black leading-snug">${esc(work.title)}</span>
-          <span class="text-[11px] font-bold text-[#666666] shrink-0">${esc(work.year)}</span>
-        </a>
-      </div>
-    `;
-  }
-
-  /* ---------- WORK Page (Curatorial 4-Col Gallery Wall + Quiet URL-Linked Discipline Switcher; omits hiddenInGrid sub-works) ---------- */
+  /* ---------- WORK Page (Curatorial Grouped Index "→ Name @ Venue - Year" + Sticky Hover / Mobile Tap Preview) ---------- */
   async function initWorks(data) {
-    const grid = document.getElementById("works-grid");
-    if (!grid) return;
+    const indexRoot = document.getElementById("works-curatorial-index");
+    if (!indexRoot) return;
+
+    const filterBar = document.getElementById("works-filter-bar");
+    const previewRoot = document.getElementById("works-preview-pane");
 
     const allVisible = data.works.filter((w) => !w.hiddenInGrid);
-    const filterBar = document.getElementById("works-filter-bar");
+    const bySlug = new Map(allVisible.map((w) => [w.slug, w]));
+
+    const makeWorkEntry = (w) => ({
+      id: `work-${w.slug}`,
+      slug: w.slug,
+      title: w.title,
+      venue: CURATORIAL_VENUE_MAP[w.slug] || w.location || w.contextBadge || "Hong Kong",
+      year: String(w.year || ""),
+      coverImage: w.coverImage,
+      materials: (w.materials || []).join(" · "),
+      note:
+        w.slug === "illuminated-spirit"
+          ? "Series of 3 sculptures: Breath of the Waterfall · Liquid Soul · Radiant Bond"
+          : w.contextBadge || w.location || "",
+    });
+
+    const residenciesEntries = [
+      {
+        id: "res-spark",
+        slug: "crafting-ecologies",
+        title: "SPARK Architectural Residency",
+        venue: "Ifö Center & Malmö, Sweden",
+        year: "2026",
+      },
+      {
+        id: "res-shiroishi",
+        slug: "illuminated-spirit",
+        title: "AIR Shiroishi Zao Residency (ILLUMINATED SPIRIT)",
+        venue: "Togatta, Miyagi, Japan",
+        year: "2026",
+      },
+      {
+        id: "comm-sheklei",
+        slug: "wood-chip-terrazzo",
+        title: "Shek Lei Estate Public Furniture Commission",
+        venue: "Kwai Chung, Hong Kong",
+        year: "2025",
+      },
+      {
+        id: "comm-interisland",
+        slug: "synchronisation",
+        title: "Inter-Island Festival Land Art Commission",
+        venue: "Chi Ma Wan, Hong Kong",
+        year: "2023",
+      },
+    ]
+      .map((item) => {
+        const w = bySlug.get(item.slug);
+        if (!w) return null;
+        return {
+          ...item,
+          coverImage: w.coverImage,
+          materials: (w.materials || []).join(" · "),
+          note: w.contextBadge || w.location || "",
+        };
+      })
+      .filter(Boolean);
+
+    const GROUPS = [
+      {
+        key: "spatial",
+        heading: "SPATIAL & INSTALLATIONS",
+        items: allVisible
+          .filter((w) => getWorkDiscipline(w) === "spatial")
+          .sort((a, b) => Number(b.year) - Number(a.year))
+          .map(makeWorkEntry),
+      },
+      {
+        key: "sculpture",
+        heading: "TIMBER & SCULPTURE",
+        items: allVisible
+          .filter((w) => getWorkDiscipline(w) === "sculpture")
+          .sort((a, b) => Number(b.year) - Number(a.year))
+          .map(makeWorkEntry),
+      },
+      {
+        key: "objects",
+        heading: "FURNITURE & OBJECTS",
+        items: allVisible
+          .filter((w) => getWorkDiscipline(w) === "objects")
+          .sort((a, b) => Number(b.year) - Number(a.year))
+          .map(makeWorkEntry),
+      },
+      {
+        key: "residencies",
+        heading: "RESIDENCIES / COMMISSIONS",
+        items: residenciesEntries,
+      },
+    ];
 
     const FILTERS = [
       { key: "all", label: "ALL" },
       { key: "spatial", label: "SPATIAL" },
       { key: "sculpture", label: "SCULPTURE" },
       { key: "objects", label: "OBJECTS" },
+      { key: "residencies", label: "RESIDENCIES / COMMISSIONS" },
     ];
 
     const params = new URLSearchParams(window.location.search);
     const rawFilter = (params.get("filter") || "all").toLowerCase();
     let activeFilter = FILTERS.some((f) => f.key === rawFilter) ? rawFilter : "all";
+    let activePreviewId = null;
+    let mobileOpenId = null;
 
-    function renderGrid() {
-      const subset =
-        activeFilter === "all"
-          ? allVisible
-          : allVisible.filter((w) => getWorkDiscipline(w) === activeFilter);
+    function updateDesktopPreview(entry) {
+      if (!previewRoot || !entry) return;
+      activePreviewId = entry.id;
 
-      grid.innerHTML = subset.map(renderPureTile).join("");
+      indexRoot.querySelectorAll(".curatorial-row").forEach((row) => {
+        row.classList.toggle("is-active", row.getAttribute("data-entry-id") === entry.id);
+      });
+
+      previewRoot.innerHTML = `
+        <a href="work.html?slug=${encodeURIComponent(entry.slug)}" class="block group space-y-3.5" aria-label="${esc(entry.title)}">
+          <div class="curatorial-preview-frame">
+            <img src="${esc(entry.coverImage)}" alt="${esc(entry.title)}" class="curatorial-preview-img group-hover:scale-[1.02] transition-transform duration-500" />
+          </div>
+          <div class="space-y-1">
+            <div class="text-[13px] font-bold text-black leading-snug group-hover:underline underline-offset-4">${esc(entry.title)}</div>
+            <div class="text-[12px] text-[#555555] leading-snug">${esc(entry.venue)} — ${esc(entry.year)}</div>
+            ${entry.materials ? `<div class="text-[11px] text-[#777777] leading-snug">${esc(entry.materials)}</div>` : ""}
+            ${entry.note ? `<div class="text-[11px] text-[#555555] pt-0.5 leading-snug">${esc(entry.note)}</div>` : ""}
+            <div class="pt-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-black">VIEW PROJECT →</div>
+          </div>
+        </a>
+      `;
+    }
+
+    function renderIndex() {
+      const activeGroups =
+        activeFilter === "all" ? GROUPS : GROUPS.filter((g) => g.key === activeFilter);
+      const entryMap = new Map();
+      activeGroups.forEach((g) => g.items.forEach((item) => entryMap.set(item.id, item)));
+
+      indexRoot.innerHTML = activeGroups
+        .map(
+          (g) => `
+          <section aria-label="${esc(g.heading)}" class="space-y-0">
+            <h2 class="curatorial-section-heading">${esc(g.heading)}</h2>
+            <ul class="list-none m-0 p-0 space-y-1">
+              ${g.items
+                .map(
+                  (item) => `
+                  <li class="m-0 p-0">
+                    <div class="curatorial-row" data-entry-id="${esc(item.id)}">
+                      <a href="work.html?slug=${encodeURIComponent(item.slug)}" data-preview-id="${esc(item.id)}" class="curatorial-link">
+                        <span class="curatorial-arrow" aria-hidden="true">→</span>
+                        <span class="min-w-0 break-words">${esc(item.title)} <span class="text-[#555555]">@ ${esc(item.venue)} - ${esc(item.year)}</span></span>
+                      </a>
+                      <button type="button" data-mobile-preview="${esc(item.id)}" aria-expanded="${mobileOpenId === item.id ? "true" : "false"}"
+                        class="lg:hidden shrink-0 text-[11px] font-bold uppercase tracking-[0.08em] text-[#666666] hover:text-black px-1.5 py-0.5">
+                        ${mobileOpenId === item.id ? "CLOSE" : "PREVIEW"}
+                      </button>
+                    </div>
+                    <div data-mobile-panel="${esc(item.id)}" class="${mobileOpenId === item.id ? "block" : "hidden"} lg:hidden pt-2 pb-4 pl-5">
+                      <a href="work.html?slug=${encodeURIComponent(item.slug)}" class="block space-y-2">
+                        <div class="curatorial-preview-frame max-w-[320px]">
+                          <img src="${esc(item.coverImage)}" alt="${esc(item.title)}" loading="lazy" class="curatorial-preview-img" />
+                        </div>
+                        <div class="text-xs text-[#555555]">${esc(item.materials || item.note)}</div>
+                        <div class="text-[11px] font-bold uppercase tracking-[0.1em] text-black">OPEN PROJECT →</div>
+                      </a>
+                    </div>
+                  </li>
+                `
+                )
+                .join("")}
+            </ul>
+          </section>
+        `
+        )
+        .join("");
 
       if (filterBar) {
         filterBar.innerHTML = FILTERS.map((f, i) => {
           const isActive = f.key === activeFilter;
           const href = f.key === "all" ? "works.html" : `works.html?filter=${f.key}`;
           const sep = i > 0 ? `<span class="text-[#cccccc] select-none" aria-hidden="true">/</span>` : "";
-          return `${sep}<a href="${href}" data-filter="${f.key}" class="text-[11px] font-black uppercase tracking-[0.14em] transition-colors ${
+          return `${sep}<a href="${href}" data-filter="${f.key}" class="text-[11px] font-black uppercase tracking-[0.12em] transition-colors ${
             isActive
               ? "text-black underline underline-offset-[5px] decoration-2"
               : "text-[#777777] hover:text-black"
@@ -335,67 +482,107 @@
             e.preventDefault();
             const next = link.getAttribute("data-filter") || "all";
             activeFilter = next;
+            mobileOpenId = null;
             const nextUrl = next === "all" ? "works.html" : `works.html?filter=${next}`;
             window.history.replaceState(null, "", nextUrl);
-            renderGrid();
+            renderIndex();
           });
         });
       }
+
+      indexRoot.querySelectorAll("a[data-preview-id]").forEach((a) => {
+        const id = a.getAttribute("data-preview-id");
+        const entry = entryMap.get(id);
+        if (!entry) return;
+        a.addEventListener("mouseenter", () => updateDesktopPreview(entry));
+        a.addEventListener("focus", () => updateDesktopPreview(entry));
+      });
+
+      indexRoot.querySelectorAll("button[data-mobile-preview]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-mobile-preview");
+          mobileOpenId = mobileOpenId === id ? null : id;
+          renderIndex();
+        });
+      });
+
+      const defaultEntry =
+        (activePreviewId && entryMap.get(activePreviewId)) ||
+        (activeGroups[0] && activeGroups[0].items[0]);
+      if (defaultEntry) {
+        updateDesktopPreview(defaultEntry);
+      }
     }
 
-    renderGrid();
+    renderIndex();
   }
 
-  /* ---------- ABOUT Page (Quiet Editorial Two-Column Bio + Compact Discipline Index + Kwai Chung Contact + Archive) ---------- */
+  /* ---------- ABOUT Page (Naveed Farro Rhythm: Bio + Double-Line Index Left, Grouped "→" Curatorial CV Right) ---------- */
   async function initAbout(data) {
-    const portraitEl = document.getElementById("about-portrait");
-    if (portraitEl && data.studio.portrait) {
-      portraitEl.src = data.studio.portrait;
-    }
+    const cvRoot = document.getElementById("about-curatorial-cv");
+    if (!cvRoot) return;
 
-    const timelineEl = document.getElementById("cv-timeline");
-    if (timelineEl) {
-      timelineEl.innerHTML = data.studio.exhibitionsAndAwards
-        .map(
-          (ev) => `
-          <div class="grid grid-cols-12 gap-3 py-3 border-b border-[#efefef] items-baseline">
-            <div class="col-span-3 sm:col-span-2 text-xs font-black tracking-[0.06em] text-black">${esc(ev.year)}</div>
-            <div class="col-span-9 sm:col-span-7 text-[13px] sm:text-sm font-semibold text-black leading-snug">
-              ${
-                ev.workSlug
-                  ? `<a href="work.html?slug=${encodeURIComponent(ev.workSlug)}" class="hover:underline underline-offset-4">${esc(ev.title)}</a>`
-                  : esc(ev.title)
-              }
-            </div>
-            <div class="col-span-9 col-start-4 sm:col-span-3 sm:col-start-auto sm:text-right text-[11px] font-bold uppercase tracking-[0.08em] text-[#666666]">${esc(ev.location)}</div>
-          </div>
-        `
-        )
-        .join("");
-    }
+    const items = data.studio.exhibitionsAndAwards || [];
+    const residencies = [];
+    const awards = [];
+    const exhibitions = [];
 
-    const indexTable = document.getElementById("chronological-index");
-    if (indexTable) {
-      const sorted = [...data.works].sort((a, b) => Number(b.year) - Number(a.year));
-      indexTable.innerHTML = sorted
-        .map((w) => {
-          const st = STATUS_META[w.status] || { label: w.status, cls: "status-completed" };
-          return `
-            <tr class="border-b border-[#efefef] hover:bg-[#fafafa] transition-colors">
-              <td class="py-3 pr-4 text-xs font-black text-black whitespace-nowrap">${esc(w.year)}</td>
-              <td class="py-3 pr-4">
-                <a href="work.html?slug=${encodeURIComponent(w.slug)}" class="text-[13px] font-black uppercase tracking-[0.06em] text-black hover:underline underline-offset-4">${esc(w.title)}</a>
-                ${w.contextBadge ? `<div class="text-xs font-medium text-[#666666] mt-0.5">${esc(w.contextBadge)}</div>` : ""}
-              </td>
-              <td class="py-3 pr-4 text-xs font-medium text-[#555555] hidden md:table-cell">${esc((w.materials || []).join(" · "))}</td>
-              <td class="py-3 text-right whitespace-nowrap">
-                <span class="text-[10px] font-extrabold px-2 py-0.5 uppercase tracking-[0.06em] ${st.cls}">${esc(st.label)}</span>
-              </td>
-            </tr>
-          `;
-        })
-        .join("");
-    }
+    items.forEach((ev) => {
+      const t = (ev.title || "").toLowerCase();
+      if (t.includes("residency") || t.includes("air ")) {
+        residencies.push(ev);
+      } else if (
+        t.includes("award") ||
+        t.includes("prize") ||
+        t.includes("medal") ||
+        t.includes("merit")
+      ) {
+        awards.push(ev);
+      } else {
+        exhibitions.push(ev);
+      }
+    });
+
+    const groups = [
+      { heading: "RESIDENCIES", rows: residencies },
+      { heading: "AWARDS", rows: awards },
+      { heading: "EXHIBITIONS", rows: exhibitions },
+    ].filter((g) => g.rows.length > 0);
+
+    cvRoot.innerHTML = groups
+      .map(
+        (g) => `
+        <section aria-label="${esc(g.heading)}" class="space-y-0">
+          <h2 class="curatorial-section-heading">${esc(g.heading)}</h2>
+          <ul class="list-none m-0 p-0 space-y-1">
+            ${g.rows
+              .map((ev) => {
+                const label = `${esc(ev.title)} <span class="text-[#555555]">@ ${esc(ev.location)} - ${esc(ev.year)}</span>`;
+                if (ev.workSlug) {
+                  return `
+                    <li class="m-0 p-0">
+                      <a href="work.html?slug=${encodeURIComponent(ev.workSlug)}" class="curatorial-link">
+                        <span class="curatorial-arrow" aria-hidden="true">→</span>
+                        <span class="min-w-0 break-words">${label}</span>
+                      </a>
+                    </li>
+                  `;
+                }
+                return `
+                  <li class="m-0 p-0">
+                    <div class="curatorial-link">
+                      <span class="curatorial-arrow" aria-hidden="true">→</span>
+                      <span class="min-w-0 break-words">${label}</span>
+                    </div>
+                  </li>
+                `;
+              })
+              .join("")}
+          </ul>
+        </section>
+      `
+      )
+      .join("");
   }
 
   /* ---------- Joris Laarman Work Detail Page (White Archival Top Full-Bleed Carousel + Bottom Left-Media / Right-Text) ---------- */
